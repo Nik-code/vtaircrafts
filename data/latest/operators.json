@@ -10,8 +10,8 @@
    "validUntil": "2027-08-02"
   },
   "ops": "Passenger & Cargo",
-  "fleetCount": 403,
-  "statedCount": 425,
+  "fleetCount": 406,
+  "statedCount": 436,
   "types": [
    {
     "name": "Airbus A320neo",
@@ -23,7 +23,7 @@
     "name": "Airbus A321neo",
     "icao": "A21N",
     "manufacturer": "Airbus",
-    "count": 159
+    "count": 162
    },
    {
     "name": "ATR 72-600",
@@ -45,11 +45,11 @@
    }
   ],
   "wings": {
-   "FW": 403,
+   "FW": 406,
    "RW": 0,
    "B": 0
   },
-  "seatsTotal": 42769,
+  "seatsTotal": 23404,
   "heroReg": "VT-IAO"
  },
  {
@@ -63,14 +63,14 @@
    "validUntil": "2028-06-30"
   },
   "ops": "Passenger & Cargo",
-  "fleetCount": 185,
-  "statedCount": 185,
+  "fleetCount": 180,
+  "statedCount": 180,
   "types": [
    {
     "name": "Airbus A320neo",
     "icao": "A20N",
     "manufacturer": "Airbus",
-    "count": 92
+    "count": 86
    },
    {
     "name": "Boeing 787-8",
@@ -82,7 +82,7 @@
     "name": "Boeing 777-300ER",
     "icao": "B77W",
     "manufacturer": "Boeing",
-    "count": 18
+    "count": 19
    },
    {
     "name": "Airbus A321",
@@ -91,16 +91,16 @@
     "count": 13
    },
    {
+    "name": "Boeing 787-9",
+    "icao": "B789",
+    "manufacturer": "Boeing",
+    "count": 10
+   },
+   {
     "name": "Airbus A321neo",
     "icao": "A21N",
     "manufacturer": "Airbus",
     "count": 10
-   },
-   {
-    "name": "Boeing 787-9",
-    "icao": "B789",
-    "manufacturer": "Boeing",
-    "count": 9
    },
    {
     "name": "Airbus A319",
@@ -119,20 +119,14 @@
     "icao": "A320",
     "manufacturer": "Airbus",
     "count": 4
-   },
-   {
-    "name": "Boeing 777-200LR",
-    "icao": "B772",
-    "manufacturer": "Boeing",
-    "count": 1
    }
   ],
   "wings": {
-   "FW": 185,
+   "FW": 180,
    "RW": 0,
    "B": 0
   },
-  "seatsTotal": 38159,
+  "seatsTotal": 37590,
   "heroReg": "VT-AEM"
  },
  {
@@ -146,8 +140,8 @@
    "validUntil": "2028-04-21"
   },
   "ops": "Passenger & Cargo",
-  "fleetCount": 107,
-  "statedCount": 107,
+  "fleetCount": 110,
+  "statedCount": 110,
   "types": [
    {
     "name": "Boeing 737-8",
@@ -159,19 +153,19 @@
     "name": "Boeing 737-800",
     "icao": "B738",
     "manufacturer": "Boeing",
-    "count": 26
+    "count": 24
    },
    {
     "name": "Airbus A320neo",
     "icao": "A20N",
     "manufacturer": "Airbus",
-    "count": 14
+    "count": 20
    },
    {
     "name": "Airbus A320",
     "icao": "A320",
     "manufacturer": "Airbus",
-    "count": 10
+    "count": 9
    },
    {
     "name": "Airbus A321neo",
@@ -181,65 +175,12 @@
    }
   ],
   "wings": {
-   "FW": 107,
+   "FW": 110,
    "RW": 0,
    "B": 0
   },
-  "seatsTotal": 19336,
+  "seatsTotal": 19900,
   "heroReg": "VT-AXJ"
- },
- {
-  "id": "spicejet",
-  "name": "SpiceJet",
-  "legalName": "Spice Jet Ltd.",
-  "category": "scheduled",
-  "website": "https://www.spicejet.com",
-  "permit": {
-   "no": "S-16",
-   "validUntil": "2028-05-16"
-  },
-  "ops": "Passenger & Cargo",
-  "fleetCount": 49,
-  "statedCount": 49,
-  "types": [
-   {
-    "name": "Dash 8 Q400",
-    "icao": "DH8D",
-    "manufacturer": "De Havilland Canada",
-    "count": 23
-   },
-   {
-    "name": "Boeing 737-800",
-    "icao": "B738",
-    "manufacturer": "Boeing",
-    "count": 12
-   },
-   {
-    "name": "Boeing 737-700",
-    "icao": "B737",
-    "manufacturer": "Boeing",
-    "count": 8
-   },
-   {
-    "name": "Boeing 737",
-    "icao": "B737",
-    "manufacturer": "Boeing",
-    "count": 3
-   },
-   {
-    "name": "Boeing 737-8",
-    "icao": "B38M",
-    "manufacturer": "Boeing",
-    "count": 3
-   }
-  ],
-  "wings": {
-   "FW": 49,
-   "RW": 0,
-   "B": 0
-  },
-  "seatsTotal": 6010,
-  "heroReg": "VT-SFB"
  },
  {
   "id": "akasa-air",
@@ -252,8 +193,8 @@
    "validUntil": "2027-07-06"
   },
   "ops": "Passenger & Cargo",
-  "fleetCount": 41,
-  "statedCount": 41,
+  "fleetCount": 43,
+  "statedCount": 43,
   "types": [
    {
     "name": "Boeing 737-8",
@@ -265,16 +206,63 @@
     "name": "Boeing 737-8-200",
     "icao": "B38M",
     "manufacturer": "Boeing",
-    "count": 18
+    "count": 20
    }
   ],
   "wings": {
-   "FW": 41,
+   "FW": 43,
    "RW": 0,
    "B": 0
   },
-  "seatsTotal": 7893,
-  "heroReg": "VT-YAI"
+  "seatsTotal": 8287,
+  "heroReg": "VT-YAO"
+ },
+ {
+  "id": "spicejet",
+  "name": "SpiceJet",
+  "legalName": "Spice Jet Ltd.",
+  "category": "scheduled",
+  "website": "https://www.spicejet.com",
+  "permit": {
+   "no": "S-16",
+   "validUntil": "2028-05-16"
+  },
+  "ops": "Passenger & Cargo",
+  "fleetCount": 42,
+  "statedCount": 42,
+  "types": [
+   {
+    "name": "Dash 8 Q400",
+    "icao": "DH8D",
+    "manufacturer": "De Havilland Canada",
+    "count": 23
+   },
+   {
+    "name": "Boeing 737-800",
+    "icao": "B738",
+    "manufacturer": "Boeing",
+    "count": 10
+   },
+   {
+    "name": "Boeing 737-700",
+    "icao": "B737",
+    "manufacturer": "Boeing",
+    "count": 8
+   },
+   {
+    "name": "Boeing 737",
+    "icao": "B737",
+    "manufacturer": "Boeing",
+    "count": 1
+   }
+  ],
+  "wings": {
+   "FW": 42,
+   "RW": 0,
+   "B": 0
+  },
+  "seatsTotal": 4641,
+  "heroReg": "VT-SFB"
  },
  {
   "id": "pawan-hans",
@@ -352,14 +340,14 @@
    "validUntil": "2028-04-28"
   },
   "ops": null,
-  "fleetCount": 26,
-  "statedCount": 26,
+  "fleetCount": 25,
+  "statedCount": 25,
   "types": [
    {
     "name": "Bell 412",
     "icao": "B412",
     "manufacturer": "Bell",
-    "count": 13
+    "count": 12
    },
    {
     "name": "Leonardo AW169",
@@ -382,10 +370,10 @@
   ],
   "wings": {
    "FW": 0,
-   "RW": 26,
+   "RW": 25,
    "B": 0
   },
-  "seatsTotal": 279,
+  "seatsTotal": 266,
   "heroReg": "VT-AZS"
  },
  {
@@ -428,53 +416,6 @@
   },
   "seatsTotal": 1372,
   "heroReg": "VT-AIV"
- },
- {
-  "id": "vsr-ventures",
-  "name": "VSR Ventures",
-  "legalName": "VSR Ventures Pvt. Ltd.",
-  "category": "non-scheduled",
-  "website": null,
-  "permit": {
-   "no": "#07/2014",
-   "validUntil": "2028-04-20"
-  },
-  "ops": null,
-  "fleetCount": 17,
-  "statedCount": 17,
-  "types": [
-   {
-    "name": "Learjet 40/45",
-    "icao": "LJ45",
-    "manufacturer": "Bombardier",
-    "count": 7
-   },
-   {
-    "name": "Embraer Legacy 600/650",
-    "icao": "E35L",
-    "manufacturer": "Embraer",
-    "count": 5
-   },
-   {
-    "name": "Beechcraft King Air 200",
-    "icao": "BE20",
-    "manufacturer": "Beechcraft",
-    "count": 4
-   },
-   {
-    "name": "Pilatus PC-12",
-    "icao": "PC12",
-    "manufacturer": "Pilatus",
-    "count": 1
-   }
-  ],
-  "wings": {
-   "FW": 17,
-   "RW": 0,
-   "B": 0
-  },
-  "seatsTotal": 165,
-  "heroReg": "VT-TRI"
  },
  {
   "id": "heligo-charters",
@@ -611,6 +552,53 @@
   },
   "seatsTotal": 252,
   "heroReg": "VT-AHI"
+ },
+ {
+  "id": "vsr-ventures",
+  "name": "VSR Ventures",
+  "legalName": "VSR Ventures Pvt. Ltd.",
+  "category": "non-scheduled",
+  "website": null,
+  "permit": {
+   "no": "#07/2014",
+   "validUntil": "2028-04-20"
+  },
+  "ops": null,
+  "fleetCount": 14,
+  "statedCount": 14,
+  "types": [
+   {
+    "name": "Learjet 40/45",
+    "icao": "LJ45",
+    "manufacturer": "Bombardier",
+    "count": 6
+   },
+   {
+    "name": "Embraer Legacy 600/650",
+    "icao": "E35L",
+    "manufacturer": "Embraer",
+    "count": 5
+   },
+   {
+    "name": "Beechcraft King Air 200",
+    "icao": "BE20",
+    "manufacturer": "Beechcraft",
+    "count": 2
+   },
+   {
+    "name": "Pilatus PC-12",
+    "icao": "PC12",
+    "manufacturer": "Pilatus",
+    "count": 1
+   }
+  ],
+  "wings": {
+   "FW": 14,
+   "RW": 0,
+   "B": 0
+  },
+  "seatsTotal": 140,
+  "heroReg": "VT-TRI"
  },
  {
   "id": "star-air",
@@ -1687,6 +1675,41 @@
   "heroReg": "VT-BKJ"
  },
  {
+  "id": "kestrel-aviation",
+  "name": "Kestrel Aviation",
+  "legalName": "Kestrel Aviation Pvt. Ltd.",
+  "category": "non-scheduled",
+  "website": null,
+  "permit": {
+   "no": "#14/2008",
+   "validUntil": "2029-05-08"
+  },
+  "ops": null,
+  "fleetCount": 5,
+  "statedCount": 5,
+  "types": [
+   {
+    "name": "Airbus H125 (AS350)",
+    "icao": "AS50",
+    "manufacturer": "Airbus Helicopters",
+    "count": 4
+   },
+   {
+    "name": "Leonardo AW119 Koala",
+    "icao": "A119",
+    "manufacturer": "Leonardo",
+    "count": 1
+   }
+  ],
+  "wings": {
+   "FW": 0,
+   "RW": 5,
+   "B": 0
+  },
+  "seatsTotal": 31,
+  "heroReg": "VT-CLN"
+ },
+ {
   "id": "shivan-aadithya-air-services",
   "name": "Shivan Aadithya Air Services",
   "legalName": "Shivan Aadithya Air Services Pvt. Ltd.",
@@ -1788,7 +1811,7 @@
    "RW": 0,
    "B": 0
   },
-  "seatsTotal": 25,
+  "seatsTotal": 18,
   "heroReg": "VT-CNS"
  },
  {
@@ -1880,53 +1903,6 @@
   "heroReg": "VT-SRE"
  },
  {
-  "id": "saarthi-airways",
-  "name": "Saarthi Airways",
-  "legalName": "Saarthi Airways Pvt. Ltd.",
-  "category": "non-scheduled",
-  "website": null,
-  "permit": {
-   "no": "#09/2010",
-   "validUntil": "2028-12-13"
-  },
-  "ops": null,
-  "fleetCount": 4,
-  "statedCount": 4,
-  "types": [
-   {
-    "name": "Beechcraft King Air 200",
-    "icao": "BE20",
-    "manufacturer": "Beechcraft",
-    "count": 1
-   },
-   {
-    "name": "Dassault Falcon 2000",
-    "icao": "F2TH",
-    "manufacturer": "Dassault",
-    "count": 1
-   },
-   {
-    "name": "DHC-6 Twin Otter",
-    "icao": "DHC6",
-    "manufacturer": "De Havilland Canada",
-    "count": 1
-   },
-   {
-    "name": "Leonardo AW109",
-    "icao": "A109",
-    "manufacturer": "Leonardo",
-    "count": 1
-   }
-  ],
-  "wings": {
-   "FW": 3,
-   "RW": 1,
-   "B": 0
-  },
-  "seatsTotal": 26,
-  "heroReg": "VT-ELX"
- },
- {
   "id": "span-air",
   "name": "Span Air",
   "legalName": "Span Air pvt. Ltd.",
@@ -1968,30 +1944,30 @@
   "heroReg": "VT-JSH"
  },
  {
-  "id": "syandan-aviation",
-  "name": "Syandan Aviation",
-  "legalName": "Syandan Aviation Pvt. Ltd.",
+  "id": "trans-bharat-aviation",
+  "name": "Trans Bharat Aviation",
+  "legalName": "Trans Bharat Aviation Pvt. Ltd.",
   "category": "non-scheduled",
   "website": null,
   "permit": {
-   "no": "#11/2025",
-   "validUntil": "2030-09-10"
+   "no": "#01/1991",
+   "validUntil": "2029-02-27"
   },
   "ops": null,
   "fleetCount": 4,
   "statedCount": 4,
   "types": [
    {
-    "name": "Leonardo AW109",
-    "icao": "A109",
-    "manufacturer": "Leonardo",
-    "count": 2
+    "name": "Bell 407",
+    "icao": "B407",
+    "manufacturer": "Bell",
+    "count": 3
    },
    {
-    "name": "Airbus H130",
-    "icao": "EC30",
+    "name": "Airbus H125 (AS350)",
+    "icao": "AS50",
     "manufacturer": "Airbus Helicopters",
-    "count": 2
+    "count": 1
    }
   ],
   "wings": {
@@ -1999,8 +1975,8 @@
    "RW": 4,
    "B": 0
   },
-  "seatsTotal": 28,
-  "heroReg": "VT-HAX"
+  "seatsTotal": 24,
+  "heroReg": "VT-HCX"
  },
  {
   "id": "ventura-airconnect",
@@ -2219,41 +2195,6 @@
   "heroReg": "VT-GIC"
  },
  {
-  "id": "forum-i-aviation",
-  "name": "Forum I Aviation",
-  "legalName": "Forum I Aviation Pvt. Ltd.",
-  "category": "non-scheduled",
-  "website": null,
-  "permit": {
-   "no": "#01/2006",
-   "validUntil": "2029-03-20"
-  },
-  "ops": null,
-  "fleetCount": 3,
-  "statedCount": 3,
-  "types": [
-   {
-    "name": "Hawker 800/850/900",
-    "icao": "H25B",
-    "manufacturer": "Hawker Beechcraft",
-    "count": 2
-   },
-   {
-    "name": "Bombardier Challenger 600 series",
-    "icao": "CL60",
-    "manufacturer": "Bombardier",
-    "count": 1
-   }
-  ],
-  "wings": {
-   "FW": 3,
-   "RW": 0,
-   "B": 0
-  },
-  "seatsTotal": 26,
-  "heroReg": "VT-KNB"
- },
- {
   "id": "golden-crane-aviation",
   "name": "Golden Crane Aviation",
   "legalName": "Golden Crane Aviation Pvt. Ltd.",
@@ -2388,41 +2329,6 @@
   "heroReg": "VT-UPA"
  },
  {
-  "id": "kestrel-aviation",
-  "name": "Kestrel Aviation",
-  "legalName": "Kestrel Aviation Pvt. Ltd.",
-  "category": "non-scheduled",
-  "website": null,
-  "permit": {
-   "no": "#14/2008",
-   "validUntil": "2029-05-08"
-  },
-  "ops": null,
-  "fleetCount": 3,
-  "statedCount": 3,
-  "types": [
-   {
-    "name": "Airbus H125 (AS350)",
-    "icao": "AS50",
-    "manufacturer": "Airbus Helicopters",
-    "count": 2
-   },
-   {
-    "name": "Leonardo AW119 Koala",
-    "icao": "A119",
-    "manufacturer": "Leonardo",
-    "count": 1
-   }
-  ],
-  "wings": {
-   "FW": 0,
-   "RW": 3,
-   "B": 0
-  },
-  "seatsTotal": 19,
-  "heroReg": "VT-CLN"
- },
- {
   "id": "maharaja-aviation",
   "name": "Maharaja Aviation",
   "legalName": "Maharaja Aviation Pvt. Ltd.",
@@ -2450,6 +2356,47 @@
   },
   "seatsTotal": 11,
   "heroReg": "VT-MAL"
+ },
+ {
+  "id": "saarthi-airways",
+  "name": "Saarthi Airways",
+  "legalName": "Saarthi Airways Pvt. Ltd.",
+  "category": "non-scheduled",
+  "website": null,
+  "permit": {
+   "no": "#09/2010",
+   "validUntil": "2028-12-13"
+  },
+  "ops": null,
+  "fleetCount": 3,
+  "statedCount": 3,
+  "types": [
+   {
+    "name": "Dassault Falcon 2000",
+    "icao": "F2TH",
+    "manufacturer": "Dassault",
+    "count": 1
+   },
+   {
+    "name": "DHC-6 Twin Otter",
+    "icao": "DHC6",
+    "manufacturer": "De Havilland Canada",
+    "count": 1
+   },
+   {
+    "name": "Leonardo AW109",
+    "icao": "A109",
+    "manufacturer": "Leonardo",
+    "count": 1
+   }
+  ],
+  "wings": {
+   "FW": 2,
+   "RW": 1,
+   "B": 0
+  },
+  "seatsTotal": 19,
+  "heroReg": "VT-ELX"
  },
  {
   "id": "sapphire-airlines",
@@ -2528,6 +2475,41 @@
   "heroReg": "VT-ASO"
  },
  {
+  "id": "syandan-aviation",
+  "name": "Syandan Aviation",
+  "legalName": "Syandan Aviation Pvt. Ltd.",
+  "category": "non-scheduled",
+  "website": null,
+  "permit": {
+   "no": "#11/2025",
+   "validUntil": "2030-09-10"
+  },
+  "ops": null,
+  "fleetCount": 3,
+  "statedCount": 3,
+  "types": [
+   {
+    "name": "Leonardo AW109",
+    "icao": "A109",
+    "manufacturer": "Leonardo",
+    "count": 2
+   },
+   {
+    "name": "Airbus H130",
+    "icao": "EC30",
+    "manufacturer": "Airbus Helicopters",
+    "count": 1
+   }
+  ],
+  "wings": {
+   "FW": 0,
+   "RW": 3,
+   "B": 0
+  },
+  "seatsTotal": 21,
+  "heroReg": "VT-HAX"
+ },
+ {
   "id": "target-air-services",
   "name": "Target Air Services",
   "legalName": "Target Air Services Pvt. Ltd.",
@@ -2567,35 +2549,6 @@
   },
   "seatsTotal": 24,
   "heroReg": "VT-ACD"
- },
- {
-  "id": "trans-bharat-aviation",
-  "name": "Trans Bharat Aviation",
-  "legalName": "Trans Bharat Aviation Pvt. Ltd.",
-  "category": "non-scheduled",
-  "website": null,
-  "permit": {
-   "no": "#01/1991",
-   "validUntil": "2029-02-27"
-  },
-  "ops": null,
-  "fleetCount": 3,
-  "statedCount": 3,
-  "types": [
-   {
-    "name": "Bell 407",
-    "icao": "B407",
-    "manufacturer": "Bell",
-    "count": 3
-   }
-  ],
-  "wings": {
-   "FW": 0,
-   "RW": 3,
-   "B": 0
-  },
-  "seatsTotal": 18,
-  "heroReg": "VT-JIB"
  },
  {
   "id": "aerokalinga-aviation",
@@ -2860,6 +2813,41 @@
   "heroReg": "VT-GPS"
  },
  {
+  "id": "forum-i-aviation",
+  "name": "Forum I Aviation",
+  "legalName": "Forum I Aviation Pvt. Ltd.",
+  "category": "non-scheduled",
+  "website": null,
+  "permit": {
+   "no": "#01/2006",
+   "validUntil": "2029-03-20"
+  },
+  "ops": null,
+  "fleetCount": 2,
+  "statedCount": 2,
+  "types": [
+   {
+    "name": "Hawker 800/850/900",
+    "icao": "H25B",
+    "manufacturer": "Hawker Beechcraft",
+    "count": 1
+   },
+   {
+    "name": "Bombardier Challenger 600 series",
+    "icao": "CL60",
+    "manufacturer": "Bombardier",
+    "count": 1
+   }
+  ],
+  "wings": {
+   "FW": 2,
+   "RW": 0,
+   "B": 0
+  },
+  "seatsTotal": 18,
+  "heroReg": "VT-BBD"
+ },
+ {
   "id": "freedom-charter-services",
   "name": "Freedom Charter Services",
   "legalName": "Freedom Charter Services Pvt. Ltd.",
@@ -2871,7 +2859,7 @@
   },
   "ops": null,
   "fleetCount": 2,
-  "statedCount": null,
+  "statedCount": 2,
   "types": [
    {
     "name": "Hawker 800/850/900",
@@ -3446,6 +3434,35 @@
   },
   "seatsTotal": 14,
   "heroReg": "VT-AUV"
+ },
+ {
+  "id": "sparzana-aviation",
+  "name": "Sparzana Aviation",
+  "legalName": "Sparzana Aviation Pvt. Ltd.",
+  "category": "non-scheduled",
+  "website": null,
+  "permit": {
+   "no": "#06/2022",
+   "validUntil": "2027-09-08"
+  },
+  "ops": null,
+  "fleetCount": 2,
+  "statedCount": 2,
+  "types": [
+   {
+    "name": "Hawker 800/850/900",
+    "icao": "H25B",
+    "manufacturer": "Hawker Beechcraft",
+    "count": 2
+   }
+  ],
+  "wings": {
+   "FW": 2,
+   "RW": 0,
+   "B": 0
+  },
+  "seatsTotal": 17,
+  "heroReg": "VT-NIS"
  },
  {
   "id": "sreeji-aviation",
@@ -4210,7 +4227,7 @@
   "website": null,
   "permit": {
    "no": "#03/2021",
-   "validUntil": "2026-10-25"
+   "validUntil": "2031-10-25"
   },
   "ops": null,
   "fleetCount": 1,
@@ -4288,6 +4305,35 @@
   },
   "seatsTotal": 10,
   "heroReg": "VT-PCR"
+ },
+ {
+  "id": "jetlinr-airways",
+  "name": "Jetlinr Airways",
+  "legalName": "Jetlinr Airways Pvt. Ltd.",
+  "category": "non-scheduled",
+  "website": null,
+  "permit": {
+   "no": "#12/2026",
+   "validUntil": "2031-10-22"
+  },
+  "ops": null,
+  "fleetCount": 1,
+  "statedCount": 1,
+  "types": [
+   {
+    "name": "Hawker 800/850/900",
+    "icao": "H25B",
+    "manufacturer": "Hawker Beechcraft",
+    "count": 1
+   }
+  ],
+  "wings": {
+   "FW": 1,
+   "RW": 0,
+   "B": 0
+  },
+  "seatsTotal": 9,
+  "heroReg": "VT-RSR"
  },
  {
   "id": "joyalukkas-india",
@@ -4433,6 +4479,35 @@
   },
   "seatsTotal": 7,
   "heroReg": "VT-KGV"
+ },
+ {
+  "id": "krystal-aviation-services",
+  "name": "Krystal Aviation Services",
+  "legalName": "Krystal Aviation Services Pvt. Ltd.",
+  "category": "non-scheduled",
+  "website": null,
+  "permit": {
+   "no": "#11/2026",
+   "validUntil": "2031-10-14"
+  },
+  "ops": null,
+  "fleetCount": 1,
+  "statedCount": 1,
+  "types": [
+   {
+    "name": "Beechcraft Premier I",
+    "icao": "PRM1",
+    "manufacturer": "Hawker Beechcraft",
+    "count": 1
+   }
+  ],
+  "wings": {
+   "FW": 1,
+   "RW": 0,
+   "B": 0
+  },
+  "seatsTotal": 6,
+  "heroReg": "VT-NPL"
  },
  {
   "id": "l-and-t-aviation-services",
@@ -4636,6 +4711,35 @@
   },
   "seatsTotal": 6,
   "heroReg": "VT-MNK"
+ },
+ {
+  "id": "miraj-aviation",
+  "name": "Miraj Aviation",
+  "legalName": "Miraj Aviation Pvt. Ltd.",
+  "category": "non-scheduled",
+  "website": null,
+  "permit": {
+   "no": "#10/2026",
+   "validUntil": "2031-09-29"
+  },
+  "ops": null,
+  "fleetCount": 1,
+  "statedCount": 1,
+  "types": [
+   {
+    "name": "Leonardo AW109",
+    "icao": "A109",
+    "manufacturer": "Leonardo",
+    "count": 1
+   }
+  ],
+  "wings": {
+   "FW": 0,
+   "RW": 1,
+   "B": 0
+  },
+  "seatsTotal": 5,
+  "heroReg": "VT-CSA"
  },
  {
   "id": "modifi-aviations",
@@ -5129,35 +5233,6 @@
   },
   "seatsTotal": 9,
   "heroReg": "VT-SNP"
- },
- {
-  "id": "sparzana-aviation",
-  "name": "Sparzana Aviation",
-  "legalName": "Sparzana Aviation Pvt. Ltd.",
-  "category": "non-scheduled",
-  "website": null,
-  "permit": {
-   "no": "#06/2022",
-   "validUntil": "2027-09-08"
-  },
-  "ops": null,
-  "fleetCount": 1,
-  "statedCount": 1,
-  "types": [
-   {
-    "name": "Hawker 800/850/900",
-    "icao": "H25B",
-    "manufacturer": "Hawker Beechcraft",
-    "count": 1
-   }
-  ],
-  "wings": {
-   "FW": 1,
-   "RW": 0,
-   "B": 0
-  },
-  "seatsTotal": 8,
-  "heroReg": "VT-RFX"
  },
  {
   "id": "steamhouse-india",

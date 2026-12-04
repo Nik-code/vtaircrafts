@@ -6,7 +6,7 @@
  "to": "2026-12-31",
  "layout": "modern",
  "dateOrder": "dmy",
- "alignment": "top",
+ "alignment": "middle",
  "rows": [
   {
    "reg": "VT-AEE",
@@ -21,8 +21,8 @@
    "kind": "deregistration",
    "type": "B 777-232LR",
    "yearOfManufacture": 2009,
-   "owner": "SPECTRE OVERSEAS AIRCRAFT LIMITED",
-   "lessor": "SPECTRE OVERSEAS AIRCRAFT LIMITED",
+   "owner": "SPECTRE OVERSEAS",
+   "lessor": "SPECTRE OVERSEAS",
    "operator": "AIR INDIA LTD",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
@@ -43,8 +43,8 @@
    "kind": "deregistration",
    "type": "B 777-232LR",
    "yearOfManufacture": 2009,
-   "owner": "SPECTRE OVERSEAS AIRCRAFT LIMITED",
-   "lessor": "SPECTRE OVERSEAS AIRCRAFT LIMITED",
+   "owner": "AIRCRAFT LIMITED SPECTRE OVERSEAS",
+   "lessor": "AIRCRAFT LIMITED SPECTRE OVERSEAS",
    "operator": "AIR INDIA LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
@@ -65,8 +65,8 @@
    "kind": "deregistration",
    "type": "B 777-232LR",
    "yearOfManufacture": 2009,
-   "owner": "SPECTRE OVERSEAS AIRCRAFT LIMITED",
-   "lessor": "SPECTRE OVERSEAS AIRCRAFT LIMITED",
+   "owner": "AIRCRAFT LIMITED SPECTRE OVERSEAS",
+   "lessor": "AIRCRAFT LIMITED SPECTRE OVERSEAS",
    "operator": "AIR INDIA LTD",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
@@ -87,8 +87,8 @@
    "kind": "deregistration",
    "type": "B 777-232LR",
    "yearOfManufacture": 2009,
-   "owner": "SPECTRE OVERSEAS AIRCRAFT LIMITED",
-   "lessor": "SPECTRE OVERSEAS AIRCRAFT LIMITED",
+   "owner": "AIRCRAFT LIMITED SPECTRE OVERSEAS",
+   "lessor": "AIRCRAFT LIMITED SPECTRE OVERSEAS",
    "operator": "AIR INDIA LTD",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
@@ -109,8 +109,8 @@
    "kind": "deregistration",
    "type": "A320-216",
    "yearOfManufacture": 2014,
-   "owner": "WILMINGTON TRUST SP SERVICES (DUBLIN) LIMITED",
-   "lessor": "WILMINGTON TRUST SP SERVICES (DUBLIN) LIMITED",
+   "owner": "AIRCRAFT LIMITED WILMINGTON TRUST SP SERVICE",
+   "lessor": "AIRCRAFT LIMITED WILMINGTON TRUST SP SERVICE",
    "operator": "AIR INDIA EXPRESS LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
@@ -129,11 +129,11 @@
     "to": "2026-12-31"
    },
    "kind": "deregistration",
-   "type": "BEECH SUPER KING AIR B-200",
+   "type": "BEECH SUPER KING AIR",
    "yearOfManufacture": 2001,
-   "owner": "VSR VENTURES PVT LTD",
-   "lessor": "-",
-   "operator": "VSR VENTURES PVT LTD",
+   "owner": "S (DUBLIN) LIMITED VSR VENTURES PVT",
+   "lessor": "S (DUBLIN) LIMITED -",
+   "operator": "VSR VENTURES",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -141,25 +141,69 @@
    }
   },
   {
-   "reg": "VT-BNF",
-   "msn": "1096",
+   "reg": "VT-BBA",
+   "msn": "69065",
    "dateOfRegistration": null,
-   "dateOfDeregistration": "2026-06-29",
-   "date": "2026-06-29",
+   "dateOfDeregistration": "2026-10-12",
+   "date": "2026-10-12",
    "period": {
     "from": "2026-01-01",
     "to": "2026-12-31"
    },
    "kind": "deregistration",
-   "type": "CESSNA CITATION BRAVO 550",
-   "yearOfManufacture": 2004,
-   "owner": "SINO INVESTMENT GLOBAL LTD",
-   "lessor": "SINO INVESTMENT GLOBAL LTD",
-   "operator": "KESTREL AVIATION PVT LTD",
+   "type": "B-200 AW169",
+   "yearOfManufacture": 2018,
+   "owner": "LTD HANS CAPITAL LLC",
+   "lessor": "HANS CAPITAL LLC",
+   "operator": "PVT LTD HIMANADMANAGEMENT SERVICE",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
     "page": 1
+   }
+  },
+  {
+   "reg": "VT-BKK",
+   "msn": "4314",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-30",
+   "date": "2026-10-30",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "A320-214",
+   "yearOfManufacture": 2010,
+   "owner": "CELESTIAL AVIATION",
+   "lessor": "CELESTIAL AVIATION",
+   "operator": "S PRIVATE LIMITED AIR INDIA EXPRESS LIMITED",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 1
+   }
+  },
+  {
+   "reg": "VT-BSD",
+   "msn": "15279423",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-23",
+   "date": "2026-10-23",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "CITATION BRAVO 550 CESSNA 152",
+   "yearOfManufacture": 1977,
+   "owner": "INVESTMENT GLOBAL LTD BANASTHALI VIDYAPITH",
+   "lessor": "INVESTMENT GLOBAL LTD -",
+   "operator": "AVIATION PVT LTD BANASTHALI VIDYAPITH",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 2
    }
   },
   {
@@ -175,13 +219,13 @@
    "kind": "deregistration",
    "type": "SA 365N",
    "yearOfManufacture": 1986,
-   "owner": "PAWAN HANS LTD",
+   "owner": "GLIDING & FLYING CLUB PAWAN HANS LTD",
    "lessor": "-",
-   "operator": "PAWAN HANS LTD",
+   "operator": "GLIDING & FLYING CLUB PAWAN HANS LTD",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 1
+    "page": 2
    }
   },
   {
@@ -203,7 +247,7 @@
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 1
+    "page": 2
    }
   },
   {
@@ -219,13 +263,13 @@
    "kind": "deregistration",
    "type": "DA-40",
    "yearOfManufacture": 2008,
-   "owner": "INDIRA GANDHI RASHTRIYA URAN AKADEMI",
+   "owner": "INDIRA GANDHI RASHTRI",
    "lessor": "-",
-   "operator": "INDIRA GANDHI RASHTRIYA URAN AKADEMI",
+   "operator": "INDIRA GANDHI RASHTRI",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 1
+    "page": 2
    }
   },
   {
@@ -241,9 +285,9 @@
    "kind": "deregistration",
    "type": "EMB-145LR",
    "yearOfManufacture": 2004,
-   "owner": "GHODAWAT ENTERPRISES PRIVATE LIMITED",
+   "owner": "YA URAN AKADEMI GHODAWAT ENTERPRISES",
    "lessor": "-",
-   "operator": "GHODAWAT ENTERPRISES PRIVATE LIMITED",
+   "operator": "YA URAN AKADEMI GHODAWAT ENTERPRISES",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -263,9 +307,9 @@
    "kind": "deregistration",
    "type": "EMB-145LR",
    "yearOfManufacture": 2004,
-   "owner": "GHODAWAT ENTERPRISES PRIVATE LIMITED",
+   "owner": "PRIVATE LIMITED GHODAWAT ENTERPRISES",
    "lessor": "NA",
-   "operator": "-",
+   "operator": "PRIVATE LIMITED -",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -285,9 +329,9 @@
    "kind": "deregistration",
    "type": "EMB-145LR",
    "yearOfManufacture": 2008,
-   "owner": "GHODAWAT ENTERPRISES PVT LTD.",
+   "owner": "PRIVATE LIMITED GHODAWAT ENTERPR",
    "lessor": "-",
-   "operator": "GHODAWAT ENTERPRISES PVT LTD",
+   "operator": "GHODAWAT ENTERPR",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -307,9 +351,9 @@
    "kind": "deregistration",
    "type": "BELL 412EP",
    "yearOfManufacture": 2006,
-   "owner": "WILMINGTON TRUST SP SERVICES DUBLIN LTD",
-   "lessor": "WILMINGTON TRUST SP SERVICES DUBLIN LTD",
-   "operator": "GLOBAL VECTRA HELICORP LTD",
+   "owner": "ISES PVT LTD. WILMINGTON TRUST SP SERVICE",
+   "lessor": "WILMINGTON TRUST SP SERVICE",
+   "operator": "ISES PVT LTD GLOBAL VECTRA HELICORP LTD",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -329,9 +373,9 @@
    "kind": "deregistration",
    "type": "AW139",
    "yearOfManufacture": 2015,
-   "owner": "GLOBAL VECTRA HELICORP LTD",
-   "lessor": "AAB ROTOR LIMITED",
-   "operator": "GLOBAL VECTRA HELICORP LTD",
+   "owner": "S DUBLIN LTD GLOBAL VECTRA HELICOR",
+   "lessor": "S DUBLIN LTD AAB ROTOR LIMITED",
+   "operator": "GLOBAL VECTRA HELICOR",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -351,9 +395,9 @@
    "kind": "deregistration",
    "type": "EC-130T2",
    "yearOfManufacture": 2016,
-   "owner": "AAA ROTOR LIMITED",
+   "owner": "P LTD AAA ROTOR LIMITED",
    "lessor": "AAA ROTOR LIMITED",
-   "operator": "GLOBAL VECTRA HELICORP LTD",
+   "operator": "P LTD GLOBAL VECTRA HELICOR",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -373,9 +417,9 @@
    "kind": "deregistration",
    "type": "AS350B3",
    "yearOfManufacture": 2021,
-   "owner": "HELISWISS IBERICA SA",
-   "lessor": "HELISWISS IBERICA SA",
-   "operator": "HIMALAYAN HELI SERVICES PVT LTD",
+   "owner": "HELISWISS IBERICA",
+   "lessor": "HELISWISS IBERICA",
+   "operator": "P LTD HIMALAYAN HELI SERVICE",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -395,9 +439,9 @@
    "kind": "deregistration",
    "type": "AS350B3",
    "yearOfManufacture": 2018,
-   "owner": "HELISWISS IBERICA S A",
-   "lessor": "HELISWISS IBERICA S A",
-   "operator": "HIMALAYAN HELI SERVICES PVT LTD",
+   "owner": "SA HELISWISS IBERICA",
+   "lessor": "SA HELISWISS IBERICA",
+   "operator": "S PVT LTD HIMALAYAN HELI",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -417,13 +461,13 @@
    "kind": "deregistration",
    "type": "A320-214",
    "yearOfManufacture": 2011,
-   "owner": "AS AIR LEASE 189 (IRELAND) LIMITED",
-   "lessor": "AS AIR LEASE 189 (IRELAND) LIMITED",
-   "operator": "AIR INDIA EXPRESS LIMITED",
+   "owner": "S A AS AIR LEASE 189",
+   "lessor": "S A AS AIR LEASE 189",
+   "operator": "SERVICES PVT LTD AIR INDIA EXPRESS LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 2
+    "page": 3
    }
   },
   {
@@ -439,13 +483,13 @@
    "kind": "deregistration",
    "type": "FALCON 7X",
    "yearOfManufacture": 2017,
-   "owner": "MERRITT AVIATIONS LIMITED",
-   "lessor": "MERRITT AVIATIONS LIMITED",
-   "operator": "AIR CHARTER SERVICES PVT. LTD",
+   "owner": "(IRELAND) LIMITED MERRITT AVIATIONS LIMITED",
+   "lessor": "(IRELAND) LIMITED MERRITT AVIATIONS LIMITED",
+   "operator": "AIR CHARTER SERVICE",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 2
+    "page": 3
    }
   },
   {
@@ -461,13 +505,13 @@
    "kind": "deregistration",
    "type": "A109C",
    "yearOfManufacture": 1991,
-   "owner": "M/S OSS AIR MANAGEMENT PVT LTD",
+   "owner": "M/S OSS AIR MANAGE",
    "lessor": "-",
-   "operator": "M/S OSS AIR MANAGEMENT PVT LTD",
+   "operator": "S PVT. LTD M/S OSS AIR MANAGE",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 2
+    "page": 3
    }
   },
   {
@@ -483,13 +527,13 @@
    "kind": "deregistration",
    "type": "TRINIDAD TB20",
    "yearOfManufacture": 1999,
-   "owner": "INDIRA GANDHI RASHTRIYA URAN AKADEMI",
+   "owner": "MENT PVT LTD INDIRA GANDHI RASHTRI",
    "lessor": "-",
-   "operator": "INDIRA GANDHI RASHTRIYA URAN AKADEMI",
+   "operator": "MENT PVT LTD INDIRA GANDHI RASHTRI",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 2
+    "page": 3
    }
   },
   {
@@ -505,9 +549,9 @@
    "kind": "deregistration",
    "type": "TRINIDAD TB20",
    "yearOfManufacture": 1999,
-   "owner": "INDIRA GANDHI RASHIRIYA URAN AKADEMI",
+   "owner": "YA URAN AKADEMI INDIRA GANDHI RASHIRIY",
    "lessor": "-",
-   "operator": "INDIRA GANDHI RASHIRIYA URAN AKADEMI",
+   "operator": "YA URAN AKADEMI INDIRA GANDHI RASHIRIY",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -527,9 +571,9 @@
    "kind": "deregistration",
    "type": "TRINIDAD TB20",
    "yearOfManufacture": 2001,
-   "owner": "INDIRA GANDHI RASHTRIYA URAN AKADEMI",
+   "owner": "A URAN AKADEMI INDIRA GANDHI RASHTRI",
    "lessor": "-",
-   "operator": "INDIRA GANDHI RASHTRIYA URAN AKADEMI",
+   "operator": "A URAN AKADEMI INDIRA GANDHI RASHTRI",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -549,9 +593,9 @@
    "kind": "deregistration",
    "type": "ZLIN Z 242L",
    "yearOfManufacture": 2005,
-   "owner": "INDIRA GANDHI RASHTIRYA URAN AKADEMI",
+   "owner": "YA URAN AKADEMI INDIRA GANDHI RASHTIR",
    "lessor": "-",
-   "operator": "INDIRA GANDHI RASHTIRYA URAN AKADEMI",
+   "operator": "YA URAN AKADEMI INDIRA GANDHI RASHTIR",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -571,9 +615,9 @@
    "kind": "deregistration",
    "type": "ZLIN Z 242L",
    "yearOfManufacture": 2005,
-   "owner": "INDIRA GANDHI RASHTRIYA URAN AKADEMI",
+   "owner": "YA URAN AKADEMI INDIRA GANDHI RASHTRI",
    "lessor": "-",
-   "operator": "INDIRA GANDHI RASHTRIYA URAN AKADEMI",
+   "operator": "YA URAN AKADEMI INDIRA GANDHI RASHTRI",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -593,9 +637,9 @@
    "kind": "deregistration",
    "type": "ZLIN Z 242L",
    "yearOfManufacture": 2005,
-   "owner": "INDIRA GANDHI RASHTIRYA URAN AKADEMI",
+   "owner": "YA URAN AKADEMI INDIRA GANDHI RASHTIR",
    "lessor": "-",
-   "operator": "INDIRA GANDHI RASHTIRYA URAN AKADEMI",
+   "operator": "YA URAN AKADEMI INDIRA GANDHI RASHTIR",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -615,9 +659,9 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2019,
-   "owner": "VMO AIRCRAFT LEASING 36 (IRELAND) LIMITED",
-   "lessor": "VMO AIRCRAFT LEASING 36 (IRELAND) LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "YA URAN AKADEMI VMO AIRCRAFT LEASING 36",
+   "lessor": "VMO AIRCRAFT LEASING 36",
+   "operator": "YA URAN AKADEMI INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -637,8 +681,8 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2019,
-   "owner": "CAVIC 17 DESIGNATED ACTIVITY COMP ANY",
-   "lessor": "CAVIC 17 DESIGNATED ACTIVITY COMP ANY",
+   "owner": "(IRELAND) LIMITED CAVIC 17 DESIGNATED ACTIVITY",
+   "lessor": "(IRELAND) LIMITED CAVIC 17 DESIGNATED ACTIVITY",
    "operator": "INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
@@ -659,13 +703,13 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2019,
-   "owner": "BANC OF AMERICA LEASING IRELAND CO., LIMITED",
-   "lessor": "BANC OF AMERICA LEASING IRELAND CO., LIMITED",
+   "owner": "COMP ANY BANC OF AMERICA LEASING IRELAND",
+   "lessor": "COMP ANY BANC OF AMERICA LEASING IRELAND",
    "operator": "INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 3
+    "page": 4
    }
   },
   {
@@ -681,13 +725,35 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2020,
-   "owner": "PURPLESUNBIRD LEASING LIMITED",
-   "lessor": "PURPLESUNBIRD LEASING LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "CO., LIMITED PURPLESUNBIRD LEASING",
+   "lessor": "CO., LIMITED PURPLESUNBIRD LEASING",
+   "operator": "INTERGLOBE AVIATION",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 3
+    "page": 4
+   }
+  },
+  {
+   "reg": "VT-IJI",
+   "msn": "9045",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-07",
+   "date": "2026-10-07",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "A320-271N",
+   "yearOfManufacture": 2019,
+   "owner": "LIMITED SDH WINGS LEASING",
+   "lessor": "LIMITED SDH WINGS LEASING",
+   "operator": "LIMITED INTERGLOBE AVIATION",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 4
    }
   },
   {
@@ -703,13 +769,13 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2019,
-   "owner": "M/S VERMILLION AVIATION (EIGHT) LIMITED",
-   "lessor": "M/S VERMILLION AVIATION (EIGHT) LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "LIMITED M/S VERMILLION AVIATION",
+   "lessor": "LIMITED M/S VERMILLION AVIATION",
+   "operator": "LIMITED INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 3
+    "page": 4
    }
   },
   {
@@ -725,13 +791,13 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2019,
-   "owner": "BANC OF AMERICA LEASING IRELAND CO., LIMITED",
-   "lessor": "BANC OF AMERICA LEASING IRELAND CO., LIMITED",
+   "owner": "(EIGHT) LIMITED BANC OF AMERICA LEASING IRELAND",
+   "lessor": "(EIGHT) LIMITED BANC OF AMERICA LEASING IRELAND",
    "operator": "INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 3
+    "page": 4
    }
   },
   {
@@ -747,9 +813,9 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2019,
-   "owner": "MAVERICK AVIATION TL II (D) LIMITED",
-   "lessor": "MAVERICK AVIATION TL II (D) LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "CO., LIMITED MAVERICK AVIATION",
+   "lessor": "CO., LIMITED MAVERICK AVIATION",
+   "operator": "INTERGLOBE AVIATION",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -769,9 +835,9 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2019,
-   "owner": "BANC OF AMERICA LEASING IRELAND CO., LIMITED",
-   "lessor": "BANC OF AMERICA LEASING IRELAND CO., LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "TL II (D) LIMITED BANC OF AMERICA LEASING IRELAND",
+   "lessor": "TL II (D) LIMITED BANC OF AMERICA LEASING IRELAND",
+   "operator": "LIMITED INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -791,8 +857,8 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2019,
-   "owner": "LUNAR AIRCRAFT TRADING COMPANY 7 LIMITED",
-   "lessor": "LUNAR AIRCRAFT TRADING COMPANY 7 LIMITED",
+   "owner": "CO., LIMITED LUNAR AIRCRAFT TRADING COMPAN",
+   "lessor": "CO., LIMITED LUNAR AIRCRAFT TRADING COMPAN",
    "operator": "INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
@@ -813,8 +879,8 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2020,
-   "owner": "AERDRAGON CRYSTAL NO.4 LEASING LIMITED",
-   "lessor": "AERDRAGON CRYSTAL NO 4 LEASING LIMITED",
+   "owner": "Y 7 LIMITED AERDRAGON CRYSTAL NO.4",
+   "lessor": "Y 7 LIMITED AERDRAGON CRYSTAL NO 4",
    "operator": "INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
@@ -823,20 +889,20 @@
    }
   },
   {
-   "reg": "VT-IKN",
-   "msn": "6819",
+   "reg": "VT-IJY",
+   "msn": "9562",
    "dateOfRegistration": null,
-   "dateOfDeregistration": "2026-05-29",
-   "date": "2026-05-29",
+   "dateOfDeregistration": "2026-10-07",
+   "date": "2026-10-07",
    "period": {
     "from": "2026-01-01",
     "to": "2026-12-31"
    },
    "kind": "deregistration",
    "type": "A320-271N",
-   "yearOfManufacture": 2016,
-   "owner": "SUBRIA TWO LIMITED",
-   "lessor": "SUBRIA TWO LIMITED",
+   "yearOfManufacture": 2020,
+   "owner": "LEASING LIMITED CAVIC 17 DESIGNATED ACTIVITY",
+   "lessor": "LEASING LIMITED CAVIC 17 DESIGNATED ACTIVITY",
    "operator": "INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
@@ -855,15 +921,15 @@
     "to": "2026-12-31"
    },
    "kind": "deregistration",
-   "type": "A320-271N",
+   "type": "271N A320-271N",
    "yearOfManufacture": 2016,
-   "owner": "M/S SUBRIA SIX LIMITED",
-   "lessor": "M/S SUBRIA SIX LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "TWO LIMITED M/S SUBRIA SIX",
+   "lessor": "TWO LIMITED M/S SUBRIA SIX",
+   "operator": "OBE AVIATION LIMITED INTERGLOBE AVIATION",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 4
+    "page": 5
    }
   },
   {
@@ -879,13 +945,13 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2016,
-   "owner": "M/S HKAC LEASING 6860 (IRELAND) LIMITED",
-   "lessor": "M/S HKAC LEASING 6860 (IRELAND) LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "LIMITED M/S HKAC LEASING 6860",
+   "lessor": "LIMITED M/S HKAC LEASING 6860",
+   "operator": "LIMITED INTERGLOBE AVIATION",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 4
+    "page": 5
    }
   },
   {
@@ -901,13 +967,13 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2016,
-   "owner": "M/S AVOLON AEROSPACE (IRELAND) AOE 51 LIMITED",
-   "lessor": "M/S AVOLON AEROSPACE (IRELAND) AOE 51 LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "(IRELAND) LIMITED M/S AVOLON AEROSPACE",
+   "lessor": "(IRELAND) LIMITED M/S AVOLON AEROSPACE",
+   "operator": "LIMITED INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 4
+    "page": 5
    }
   },
   {
@@ -923,13 +989,13 @@
    "kind": "deregistration",
    "type": "A321-271NX",
    "yearOfManufacture": 2019,
-   "owner": "GY AVIATION LEASE 1902 CO., LIMITED",
-   "lessor": "GY AVIATION LEASE 1902 CO., LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "(IRELAND) AOE 51 LIMITED GY AVIATION LEASE",
+   "lessor": "(IRELAND) AOE 51 LIMITED GY AVIATION LEASE",
+   "operator": "INTERGLOBE AVIATION",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 4
+    "page": 5
    }
   },
   {
@@ -945,13 +1011,13 @@
    "kind": "deregistration",
    "type": "A321-271NX",
    "yearOfManufacture": 2019,
-   "owner": "BLACKBIRD CAPITAL II LEASING 2 LIMITED",
-   "lessor": "BLACKBIRD CAPITAL II LEASING 2 LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "1902 CO., LIMITED BLACKBIRD CAPITAL II",
+   "lessor": "1902 CO., LIMITED BLACKBIRD CAPITAL II",
+   "operator": "LIMITED INTERGLOBE AVIATION",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 4
+    "page": 5
    }
   },
   {
@@ -967,9 +1033,9 @@
    "kind": "deregistration",
    "type": "A321-271NX",
    "yearOfManufacture": 2020,
-   "owner": "GY AVIATION LEASE 1903 CO., LIMITED",
-   "lessor": "GY AVIATION LEASE 1903 CO., LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "LEASING 2 LIMITED GY AVIATION LEASE",
+   "lessor": "LEASING 2 LIMITED GY AVIATION LEASE",
+   "operator": "LIMITED INTERGLOBE AVIATION",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -989,9 +1055,9 @@
    "kind": "deregistration",
    "type": "A321-271NX",
    "yearOfManufacture": 2019,
-   "owner": "GY AVIATION LEASE 1904 CO., LIMITED",
-   "lessor": "GY AVIATION LEASE 1904 CO., LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "1903 CO., LIMITED GY AVIATION LEASE",
+   "lessor": "1903 CO., LIMITED GY AVIATION LEASE",
+   "operator": "LIMITED INTERGLOBE AVIATION",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -1011,9 +1077,9 @@
    "kind": "deregistration",
    "type": "A321-271NX",
    "yearOfManufacture": 2020,
-   "owner": "GY AVIATION LEASE 1905 CO., LIMITED",
-   "lessor": "GY AVIATION LEASE 1905 CO., LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "1904 CO., LIMITED GY AVIATION LEASE",
+   "lessor": "1904 CO., LIMITED GY AVIATION LEASE",
+   "operator": "LIMITED INTERGLOBE AVIATION",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -1033,9 +1099,9 @@
    "kind": "deregistration",
    "type": "A321-271NX",
    "yearOfManufacture": 2019,
-   "owner": "GY AVIATION LEASING 1906 CO., LIMITED",
-   "lessor": "GY AVIATION LEASING 1906 CO., LIMITED",
-   "operator": "M/S INTERGLOBE AVIATION LIMITED",
+   "owner": "1905 CO., LIMITED GY AVIATION LEASING",
+   "lessor": "1905 CO., LIMITED GY AVIATION LEASING",
+   "operator": "LIMITED M/S INTERGLOBE",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -1055,9 +1121,9 @@
    "kind": "deregistration",
    "type": "A321-271NX",
    "yearOfManufacture": 2020,
-   "owner": "GY AVIATION LEASE 1908 CO., LIMITED",
-   "lessor": "GY AVIATION LEASE 1908 CO., LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "1906 CO., LIMITED GY AVIATION LEASE",
+   "lessor": "1906 CO., LIMITED GY AVIATION LEASE",
+   "operator": "AVIATION LIMITED INTERGLOBE AVIATION",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -1077,13 +1143,79 @@
    "kind": "deregistration",
    "type": "A321-271NX",
    "yearOfManufacture": 2020,
-   "owner": "GY AVIATION LEASE 1907 CO., LIMITED",
-   "lessor": "GY AVIATION LEASE 1907 CO., LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "1908 CO., LIMITED GY AVIATION LEASE 1907 CO.,",
+   "lessor": "1908 CO., LIMITED GY AVIATION LEASE 1907 CO.,",
+   "operator": "LIMITED INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
     "page": 5
+   }
+  },
+  {
+   "reg": "VT-IUO",
+   "msn": "9285",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-12",
+   "date": "2026-10-12",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "A321-271NX",
+   "yearOfManufacture": 2020,
+   "owner": "LIMITED AERDRAGON CRYSTAL NO. 1",
+   "lessor": "LIMITED AERDRAGON CRYSTAL NO. 1",
+   "operator": "INTERGLOBE AVIATION LIMITED",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 6
+   }
+  },
+  {
+   "reg": "VT-IUP",
+   "msn": "9156",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-19",
+   "date": "2026-10-19",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "A321-271NX",
+   "yearOfManufacture": 2020,
+   "owner": "LEASING LIMITED GY AVIATION LEASE",
+   "lessor": "LEASING LIMITED GY AVIATION LEASE",
+   "operator": "INTERGLOBE AVIATION",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 6
+   }
+  },
+  {
+   "reg": "VT-IVP",
+   "msn": "8345",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-16",
+   "date": "2026-10-16",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "A320-271N",
+   "yearOfManufacture": 2018,
+   "owner": "1909 CO LIMITED DYNAM AVIATION IRELAND",
+   "lessor": "1909 CO LIMITED DYNAM AVIATION IRELAND",
+   "operator": "LIMITED INTERGLOBE AVIATION",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 6
    }
   },
   {
@@ -1099,13 +1231,13 @@
    "kind": "deregistration",
    "type": "A320-271N",
    "yearOfManufacture": 2018,
-   "owner": "M/S KLAATU AIRCRAFT LEASING (IRELAND) LIMITED",
-   "lessor": "M/S KLAATU AIRCRAFT LEASING (IRELAND) LIMITED",
-   "operator": "INTERGLOBE AVIATION LIMITED",
+   "owner": "LIMITED M/S KLAATU AIRCRAFT LEASING",
+   "lessor": "LIMITED M/S KLAATU AIRCRAFT LEASING",
+   "operator": "LIMITED INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 5
+    "page": 6
    }
   },
   {
@@ -1121,13 +1253,13 @@
    "kind": "deregistration",
    "type": "ATR 72-212A (600 VERSION)",
    "yearOfManufacture": 2019,
-   "owner": "M/S SANDYCOVE AIRCRAFT LEASING LIMITED",
-   "lessor": "M/S SANDYCOVE AIRCRAFT LEASING LIMITED",
+   "owner": "(IRELAND) LIMITED M/S SANDYCOVE AIRCRAFT",
+   "lessor": "(IRELAND) LIMITED M/S SANDYCOVE AIRCRAFT",
    "operator": "INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 5
+    "page": 6
    }
   },
   {
@@ -1143,13 +1275,13 @@
    "kind": "deregistration",
    "type": "ATR 72-212A (600 VERSION)",
    "yearOfManufacture": 2019,
-   "owner": "M/S SANDYCOVE AIRCRAFT LEASING LIMITED",
-   "lessor": "M/S SANDYCOVE AIRCRAFT LEASING LIMITED",
+   "owner": "LEASING LIMITED M/S SANDYCOVE AIRCRAFT",
+   "lessor": "LEASING LIMITED M/S SANDYCOVE AIRCRAFT",
    "operator": "INTERGLOBE AVIATION LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 5
+    "page": 6
    }
   },
   {
@@ -1165,13 +1297,13 @@
    "kind": "deregistration",
    "type": "B 777-300 ER",
    "yearOfManufacture": 2007,
-   "owner": "JET AIRWAYS INDIA LIMITED",
-   "lessor": "JET AIRWAYS INDIA LIMITED",
-   "operator": "JET AIRWAYS INDIA LIMITED",
+   "owner": "LEASING LIMITED JET AIRWAYS INDIA",
+   "lessor": "LEASING LIMITED JET AIRWAYS INDIA",
+   "operator": "JET AIRWAYS INDIA",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 5
+    "page": 6
    }
   },
   {
@@ -1187,13 +1319,13 @@
    "kind": "deregistration",
    "type": "B 777-35RER",
    "yearOfManufacture": 2007,
-   "owner": "JET AIRWAYS INDIA LTD",
-   "lessor": "JET AIRWAYS INDIA LTD",
-   "operator": "JET AIRWAYS INDIA LTD",
+   "owner": "LIMITED JET AIRWAYS",
+   "lessor": "LIMITED JET AIRWAYS",
+   "operator": "LIMITED JET AIRWAYS",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 5
+    "page": 6
    }
   },
   {
@@ -1209,13 +1341,13 @@
    "kind": "deregistration",
    "type": "B 777-35RER",
    "yearOfManufacture": 2007,
-   "owner": "JET AIRWAYS INDIA LTD",
-   "lessor": "JET AIRWAYS INDIA LTD",
-   "operator": "JET AIRWAYS INDIA LTD",
+   "owner": "INDIA LTD JET AIRWAYS",
+   "lessor": "INDIA LTD JET AIRWAYS",
+   "operator": "INDIA LTD JET AIRWAYS",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 5
+    "page": 6
    }
   },
   {
@@ -1231,9 +1363,9 @@
    "kind": "deregistration",
    "type": "B 777-35RER",
    "yearOfManufacture": 2007,
-   "owner": "JET AIRWAYS INDIA LTD",
-   "lessor": "JET AIRWAYS INDIA LTD",
-   "operator": "JET AIRWAYS INDIA LTD",
+   "owner": "INDIA LTD JET AIRWAYS",
+   "lessor": "INDIA LTD JET AIRWAYS",
+   "operator": "INDIA LTD JET AIRWAYS",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -1253,9 +1385,9 @@
    "kind": "deregistration",
    "type": "B 777-35RER",
    "yearOfManufacture": 2007,
-   "owner": "JET AIRWAYS INDIA LTD",
-   "lessor": "JET AIRWAYS INDIA LTD",
-   "operator": "JET AIRWAYS INDIA LTD",
+   "owner": "INDIA LTD JET AIRWAYS",
+   "lessor": "INDIA LTD JET AIRWAYS",
+   "operator": "INDIA LTD JET AIRWAYS",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -1275,9 +1407,9 @@
    "kind": "deregistration",
    "type": "AS350B3",
    "yearOfManufacture": 2001,
-   "owner": "M/S. HIMALAYAN HELI SERVICES PVT LTD",
-   "lessor": "-",
-   "operator": "M/S. HIMALAYAN HELI SERVICES PVT LTD",
+   "owner": "INDIA LTD M/S. HIMALAYAN HELI SERVICE",
+   "lessor": "INDIA LTD -",
+   "operator": "INDIA LTD M/S. HIMALAYAN HELI SERVICE",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -1297,9 +1429,9 @@
    "kind": "deregistration",
    "type": "A320-216",
    "yearOfManufacture": 2008,
-   "owner": "WILMINGTON TRUST SP SERVICES (DUBLIN) LIMITED",
-   "lessor": "WILMINGTON TRUST SP SERVICES (DUBLIN) LIMITED",
-   "operator": "AIR INDIA EXPRESS LIMITED",
+   "owner": "S PVT LTD WILMINGTON",
+   "lessor": "WILMINGTON",
+   "operator": "S PVT LTD AIR INDIA EXPRESS",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -1319,13 +1451,13 @@
    "kind": "deregistration",
    "type": "A320-216",
    "yearOfManufacture": 2008,
-   "owner": "WILMINGTON TRUST SP SERVICES (DUBLIN) LIMITED",
-   "lessor": "WILMINGTON TRUST SP SERVICES (DUBLIN) LIMITED",
-   "operator": "AIR INDIA EXPRESS LIMITED",
+   "owner": "TRUST SP SERVICES (DUBLIN) LIMITED WILMINGTON TRUST SP SERVICE",
+   "lessor": "TRUST SP SERVICES (DUBLIN) LIMITED WILMINGTON TRUST SP SERVICE",
+   "operator": "LIMITED AIR INDIA EXPRESS LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 6
+    "page": 7
    }
   },
   {
@@ -1341,18 +1473,40 @@
    "kind": "deregistration",
    "type": "BD-700-1A11 (GLOBAL 5000)",
    "yearOfManufacture": 2006,
-   "owner": "VISTAJET MALTA AIRCRAFT FIFTEEN LIMITED",
-   "lessor": "VISTAJET MALTA AIRCRAFT FIFTEEN LIMITED",
-   "operator": "RELIANCE TRANSPORT AND TRAVELS PRIVATE LIMITED",
+   "owner": "S (DUBLIN) LIMITED VISTAJET MALTA AIRCRAFT FIFTEEN",
+   "lessor": "S (DUBLIN) LIMITED VISTAJET MALTA AIRCRAFT FIFTEEN",
+   "operator": "RELIANCE TRANSPORT AND TRAVELS",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 6
+    "page": 7
+   }
+  },
+  {
+   "reg": "VT-KNB",
+   "msn": "258815",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-12",
+   "date": "2026-10-12",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "HAWKER 850 XP",
+   "yearOfManufacture": 2006,
+   "owner": "LIMITED FORUM I AVIATION PRIVATE",
+   "lessor": "LIMITED FORUM I AVIATION PRIVATE",
+   "operator": "PRIVATE LIMITED FORUM I AVIATION PRIVATE",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 7
    }
   },
   {
    "reg": "VT-KNV",
-   "msn": "HAL-K/HINDUSTAN-228/4160",
+   "msn": "HAL-K/HINDUSTAN-",
    "dateOfRegistration": null,
    "dateOfDeregistration": "2026-05-15",
    "date": "2026-05-15",
@@ -1363,18 +1517,18 @@
    "kind": "deregistration",
    "type": "Hindustan 228-201",
    "yearOfManufacture": 2025,
-   "owner": "HINDUSTAN AERONAUTICS LIMITED",
-   "lessor": "-",
-   "operator": "HINDUSTAN AERONAUTICS LIMITED",
+   "owner": "LIMITED HINDUSTAN AERONAU",
+   "lessor": "LIMITED -",
+   "operator": "LIMITED HINDUSTAN AERONAU",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 6
+    "page": 7
    }
   },
   {
    "reg": "VT-KNW",
-   "msn": "HAL-K/HINDUSTAN-228/4161",
+   "msn": "228/4160HAL-K/HINDUSTAN-",
    "dateOfRegistration": null,
    "dateOfDeregistration": "2026-05-15",
    "date": "2026-05-15",
@@ -1385,18 +1539,18 @@
    "kind": "deregistration",
    "type": "Hindustan 228-201",
    "yearOfManufacture": 2025,
-   "owner": "HINDUSTAN AERONAUTICS LIMITED",
+   "owner": "TICS LIMITED HINDUSTAN AERONAU",
    "lessor": "-",
-   "operator": "HINDUSTAN AERONAUTICS LIMITED",
+   "operator": "TICS LIMITED HINDUSTAN AERONAU",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 6
+    "page": 7
    }
   },
   {
    "reg": "VT-KUL",
-   "msn": "3370",
+   "msn": "228/41613370",
    "dateOfRegistration": null,
    "dateOfDeregistration": "2026-02-19",
    "date": "2026-02-19",
@@ -1407,13 +1561,13 @@
    "kind": "deregistration",
    "type": "A320-216",
    "yearOfManufacture": 2008,
-   "owner": "WILMINGTON TRUST SP SERVICES (DUBLIN) LIMITED",
-   "lessor": "WILMINGTON TRUST SP SERVICES (DUBLIN) LIMITED",
-   "operator": "AIR INDIA EXPRESS LIMITED",
+   "owner": "TICS LIMITED WILMINGTON TRUST SP SERVICE",
+   "lessor": "WILMINGTON TRUST SP SERVICE",
+   "operator": "TICS LIMITED AIR INDIA EXPRESS LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 6
+    "page": 7
    }
   },
   {
@@ -1427,15 +1581,15 @@
     "to": "2026-12-31"
    },
    "kind": "deregistration",
-   "type": "BEECH SUPER KING AIR B-300 (350)",
+   "type": "BEECH SUPER KING AIR",
    "yearOfManufacture": 2007,
-   "owner": "VSR CORPORATION PVT. LTD.",
-   "lessor": "-",
-   "operator": "VSR CORPORATION PVT. LTD.",
+   "owner": "S (DUBLIN) LIMITED VSR CORPORATION",
+   "lessor": "S (DUBLIN) LIMITED -",
+   "operator": "VSR CORPORATION",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 6
+    "page": 7
    }
   },
   {
@@ -1449,15 +1603,15 @@
     "to": "2026-12-31"
    },
    "kind": "deregistration",
-   "type": "B 737-8",
+   "type": "B-300 (350) B 737-8",
    "yearOfManufacture": 2018,
-   "owner": "SKY HIGH LXXVIII LEASING COMPANY LIMITED",
-   "lessor": "SKY HIGH LXXVIII LEASING COMPANY LIMITED",
-   "operator": "M/S SPICEJET LIMITED",
+   "owner": "PVT. LTD. SKY HIGH LXXVIII LEASING",
+   "lessor": "SKY HIGH LXXVIII LEASING",
+   "operator": "PVT. LTD. M/S SPICEJET LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 6
+    "page": 7
    }
   },
   {
@@ -1473,8 +1627,8 @@
    "kind": "deregistration",
    "type": "A320-214",
    "yearOfManufacture": 2007,
-   "owner": "WNG II AIRCRAFT LEASING 15 LIMITED",
-   "lessor": "WNG II AIRCRAFT LEASING 15 LIMITED",
+   "owner": "COMPANY LIMITED WNG II AIRCRAFT LEASING",
+   "lessor": "COMPANY LIMITED WNG II AIRCRAFT LEASING",
    "operator": "AIR INDIA EXPRESS LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
@@ -1495,9 +1649,9 @@
    "kind": "deregistration",
    "type": "BELL 407",
    "yearOfManufacture": 2004,
-   "owner": "ARCELORMITTAL NIPPON STEEL INDIA LIMITED",
-   "lessor": "-",
-   "operator": "ARCELORMITTAL NIPPON STEEL INDIA LIMITED",
+   "owner": "15 LIMITED ARCELORMITTAL NIPPON STEEL",
+   "lessor": "15 LIMITED -",
+   "operator": "ARCELORMITTAL NIPPON STEEL",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
@@ -1517,13 +1671,13 @@
    "kind": "deregistration",
    "type": "B 737-8",
    "yearOfManufacture": 2018,
-   "owner": "SKY HIGH LXXX LEASING COMPANY LIMITED",
-   "lessor": "SKY HIGH LXXX LEASING COMPANY LIMITED",
-   "operator": "SPICEJET LIMITED",
+   "owner": "INDIA LIMITED SKY HIGH LXXX LEASING",
+   "lessor": "SKY HIGH LXXX LEASING",
+   "operator": "INDIA LIMITED SPICEJET LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 7
+    "page": 8
    }
   },
   {
@@ -1539,13 +1693,13 @@
    "kind": "deregistration",
    "type": "B 737-8",
    "yearOfManufacture": 2018,
-   "owner": "SKY HIGH LXXX LEASING COMPANY LIMITED",
-   "lessor": "SKY HIGH LXXX LEASING COMPANY LIMITED",
+   "owner": "COMPANY LIMITED SKY HIGH LXXX LEASING",
+   "lessor": "COMPANY LIMITED SKY HIGH LXXX LEASING",
    "operator": "SPICEJET LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 7
+    "page": 8
    }
   },
   {
@@ -1561,13 +1715,13 @@
    "kind": "deregistration",
    "type": "B 737-8",
    "yearOfManufacture": 2018,
-   "owner": "SKY HIGH LXXVIII LEASING COMPANY LIMITED",
-   "lessor": "SKY HIGH LXXVIII LEASING COMPANY LIMITED",
+   "owner": "COMPANY LIMITED SKY HIGH LXXVIII LEASING",
+   "lessor": "COMPANY LIMITED SKY HIGH LXXVIII LEASING",
    "operator": "M/S SPICEJET LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 7
+    "page": 8
    }
   },
   {
@@ -1583,13 +1737,13 @@
    "kind": "deregistration",
    "type": "B 737-8",
    "yearOfManufacture": 2018,
-   "owner": "WILMINGTON TRUST SP SERVICES DUBLIN LIMITED",
-   "lessor": "WILMINGTON TRUST SP SERVICES DUBLIN LIMITED",
+   "owner": "COMPANY LIMITED WILMINGTON TRUST SP SERVICE",
+   "lessor": "COMPANY LIMITED WILMINGTON TRUST SP SERVICE",
    "operator": "M/S SPICEJET LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 7
+    "page": 8
    }
   },
   {
@@ -1605,13 +1759,13 @@
    "kind": "deregistration",
    "type": "B 737-8",
    "yearOfManufacture": 2018,
-   "owner": "WILMINGTON TRUST SP SERVICES DUBLIN LIMITED",
-   "lessor": "WILMINGTON TRUST SP SERVICES DUBLIN LIMITED",
+   "owner": "S DUBLIN LIMITED WILMINGTON TRUST SP SERVICE",
+   "lessor": "S DUBLIN LIMITED WILMINGTON TRUST SP SERVICE",
    "operator": "SPICEJET LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 7
+    "page": 8
    }
   },
   {
@@ -1627,13 +1781,13 @@
    "kind": "deregistration",
    "type": "B 737-8",
    "yearOfManufacture": 2018,
-   "owner": "WILMINGTON TRUST SP SERVICES DUBLIN LIMITED",
-   "lessor": "WILMINGTON TRUST SP SERVICES DUBLIN LIMITED",
+   "owner": "S DUBLIN LIMITED WILMINGTON TRUST SP SERVICE",
+   "lessor": "S DUBLIN LIMITED WILMINGTON TRUST SP SERVICE",
    "operator": "M/S SPICEJET LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 7
+    "page": 8
    }
   },
   {
@@ -1649,13 +1803,13 @@
    "kind": "deregistration",
    "type": "A109C",
    "yearOfManufacture": 1992,
-   "owner": "M/S OSS AIR MANAGEMENT PVT LTD",
-   "lessor": "-",
-   "operator": "M/S OSS AIR MANAGEMENT PVT LTD",
+   "owner": "S DUBLIN LIMITED M/S OSS AIR MANAGE",
+   "lessor": "S DUBLIN LIMITED -",
+   "operator": "M/S OSS AIR MANAGE",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 7
+    "page": 8
    }
   },
   {
@@ -1671,13 +1825,13 @@
    "kind": "deregistration",
    "type": "A109C",
    "yearOfManufacture": 1995,
-   "owner": "M/S OSS AIR MANAGEMENT PRIVATE LIMITED",
+   "owner": "MENT PVT LTD M/S OSS AIR MANAGEMENT",
    "lessor": "-",
-   "operator": "M/S OSS AIR MANAGEMENT PRIVATE LIMITED",
+   "operator": "MENT PVT LTD M/S OSS AIR MANAGEMENT",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 7
+    "page": 8
    }
   },
   {
@@ -1693,13 +1847,13 @@
    "kind": "deregistration",
    "type": "A320-216",
    "yearOfManufacture": 2013,
-   "owner": "WILMINGTON TRUST SP SERVICES (DUBLIN) LIMITED",
-   "lessor": "WILMINGTON TRUST SP SERVICES (DUBLIN) LIMITED",
-   "operator": "AIR INDIA EXPRESS LIMITED",
+   "owner": "PRIVATE LIMITED WILMINGTON TRUST SP SERVICE",
+   "lessor": "WILMINGTON TRUST SP SERVICE",
+   "operator": "PRIVATE LIMITED AIR INDIA EXPRESS LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 7
+    "page": 8
    }
   },
   {
@@ -1715,8 +1869,8 @@
    "kind": "deregistration",
    "type": "BD-700-1A11 (GLOBAL 5000)",
    "yearOfManufacture": 2018,
-   "owner": "BANK OF UTAH TRUSTEE",
-   "lessor": "BANK OF UTAH TRUSTEE",
+   "owner": "S (DUBLIN) LIMITED BANK OF UTAH TRUSTEE",
+   "lessor": "S (DUBLIN) LIMITED BANK OF UTAH TRUSTEE",
    "operator": "BAJAJ HOLDINGS & INVESTMENT LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
@@ -1735,15 +1889,81 @@
     "to": "2026-12-31"
    },
    "kind": "deregistration",
-   "type": "EMB-500 (PHENOM 100)",
+   "type": "EMB-500 (PHENOM",
    "yearOfManufacture": 2010,
    "owner": "T A JETS FZE",
    "lessor": "T A JETS FZE",
-   "operator": "TAI JETS PRIVATE LIMITED",
+   "operator": "TAI JETS PRIVATE",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 8
+    "page": 9
+   }
+  },
+  {
+   "reg": "VT-SLC",
+   "msn": "34956",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-19",
+   "date": "2026-10-19",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "100) B 737-900ER",
+   "yearOfManufacture": 2008,
+   "owner": "SASOF III (A6) AVIATION",
+   "lessor": "SASOF III (A6) AVIATION",
+   "operator": "LIMITED SPICEJET LIMITED",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 9
+   }
+  },
+  {
+   "reg": "VT-SLF",
+   "msn": "33593",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-19",
+   "date": "2026-10-19",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "B 737-800",
+   "yearOfManufacture": 2006,
+   "owner": "IRELAND DAC M/S SASOF III A13",
+   "lessor": "IRELAND DAC M/S BLACKBIRD GINGER LIMITED",
+   "operator": "M/S SPICEJET LTD",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 9
+   }
+  },
+  {
+   "reg": "VT-SLG",
+   "msn": "33594",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-19",
+   "date": "2026-10-19",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "B 737-800",
+   "yearOfManufacture": 2006,
+   "owner": "AVIATION IRELAND DAC SASOF III A 13 AVIATION",
+   "lessor": "SNOWY OWL LEASING",
+   "operator": "M/S SPICEJET LIMITED",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 9
    }
   },
   {
@@ -1757,15 +1977,37 @@
     "to": "2026-12-31"
    },
    "kind": "deregistration",
-   "type": "BEECH SUPER KING AIR B-200C",
+   "type": "BEECH SUPER KING AIR",
    "yearOfManufacture": 1993,
-   "owner": "M/S VSR VENTURES PVT LTD",
-   "lessor": "-",
-   "operator": "M/S VSR VENTURES PVT LTD",
+   "owner": "IRELAND DAC M/S VSR VENTURES PVT",
+   "lessor": "LIMITED -",
+   "operator": "M/S VSR VENTURES PVT",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 8
+    "page": 9
+   }
+  },
+  {
+   "reg": "VT-SZL",
+   "msn": "34961",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-19",
+   "date": "2026-10-19",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "B-200C B 737-900ER",
+   "yearOfManufacture": 2008,
+   "owner": "LTD SASOF III (A6) AVIATION",
+   "lessor": "SASOF III (A6) AVIATION",
+   "operator": "LTD SPICEJET LIMITED",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 9
    }
   },
   {
@@ -1781,13 +2023,35 @@
    "kind": "deregistration",
    "type": "B 737-8AL",
    "yearOfManufacture": 2014,
-   "owner": "ALAFCO IRISH AIRCRAFT LEASING EIGHT LIMITED",
+   "owner": "IRELAND DAC ALAFCO IRISH AIRCRAFT LEASING",
+   "lessor": "IRELAND DAC TATA SIA AIRLINES LIMITED",
+   "operator": "AIR INDIA EXPRESS LIMITED",
+   "source": {
+    "file": "Aircraft_Deregistered_Report 2026.pdf",
+    "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
+    "page": 9
+   }
+  },
+  {
+   "reg": "VT-TGH",
+   "msn": "39066",
+   "dateOfRegistration": null,
+   "dateOfDeregistration": "2026-10-07",
+   "date": "2026-10-07",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-31"
+   },
+   "kind": "deregistration",
+   "type": "B 737-8AL",
+   "yearOfManufacture": 2014,
+   "owner": "EIGHT LIMITED ALAFCO IRISH AIRCRAFT LEASING",
    "lessor": "TATA SIA AIRLINES LIMITED",
    "operator": "AIR INDIA EXPRESS LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 8
+    "page": 9
    }
   },
   {
@@ -1803,13 +2067,13 @@
    "kind": "deregistration",
    "type": "BD-700-1A11 (GLOBAL 5000)",
    "yearOfManufacture": 2011,
-   "owner": "VISTAJET MALTA AIRCRAFT ELEVEN MAPCC LTD",
-   "lessor": "VISTAJET MALTA AIRCRAFT ELEVEN MAPCC LTD",
-   "operator": "RELIANCE TRANSPORT AND TRAVELS PRIVATE LIMITED",
+   "owner": "EIGHT LIMITED VISTAJET MALTA AIRCRAFT ELEVEN",
+   "lessor": "VISTAJET MALTA AIRCRAFT ELEVEN",
+   "operator": "RELIANCE TRANSPORT AND TRAVELS",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 8
+    "page": 9
    }
   },
   {
@@ -1825,15 +2089,26 @@
    "kind": "deregistration",
    "type": "A320-216",
    "yearOfManufacture": 2014,
-   "owner": "CIT AEROSPACE INTERNATIONAL UNLIMITED COMPANY",
-   "lessor": "CIT AEROSPACE INTERNATIONAL UNLIMITED COMPANY",
-   "operator": "AIR INDIA EXPRESS LIMITED",
+   "owner": "MAPCC LTD CIT AEROSPACE INTERNATIONAL UNLIMITED COMPANY",
+   "lessor": "MAPCC LTD CIT AEROSPACE INTERNATIONAL UNLIMITED COMPANY",
+   "operator": "PRIVATE LIMITED AIR INDIA EXPRESS LIMITED",
    "source": {
     "file": "Aircraft_Deregistered_Report 2026.pdf",
     "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/aircraft/registration/aircraftReport/Aircraft_Deregistered_Report%202026.pdf",
-    "page": 8
+    "page": 9
    }
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "page": 0,
+   "reason": "no date for VT-BNF",
+   "text": " | 29-06-"
+  },
+  {
+   "page": 3,
+   "reason": "no date for VT-IKN",
+   "text": " | 29-05-"
+  }
+ ]
 }

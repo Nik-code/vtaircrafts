@@ -1,0 +1,17 @@
+{
+  "fetchedAt": "2026-12-04T04:38:02.658Z",
+  "files": [
+    {
+      "file": "sch-oper.pdf",
+      "sha": "5cb51b6926287f8bd708beb864fd8006185cac8df63047f9a3d5578221090701",
+      "asOn": "2026-10-31",
+      "lastModified": "Mon, 09 Nov 2026 05:31:41 GMT"
+    },
+    {
+      "file": "ns-oper.pdf",
+      "sha": "183d308c814707b35649afd1c7aba36eb5fc0e5c85cff27071b28e38fe05e783",
+      "asOn": "2026-10-31",
+      "lastModified": "Mon, 09 Nov 2026 05:33:30 GMT"
+    }
+  ]
+}

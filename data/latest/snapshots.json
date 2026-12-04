@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-10-31",
+  "list": "non-scheduled",
+  "source": "dgca",
+  "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/airOperation/certification/nonscheduled/ns-oper.pdf",
+  "sha256": "183d308c814707b35649afd1c7aba36eb5fc0e5c85cff27071b28e38fe05e783",
+  "aircraft": 471,
+  "operators": 142
+ },
+ {
+  "date": "2026-10-31",
+  "list": "scheduled",
+  "source": "dgca",
+  "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/airOperation/certification/scheduled/sch-oper.pdf",
+  "sha256": "5cb51b6926287f8bd708beb864fd8006185cac8df63047f9a3d5578221090701",
+  "aircraft": 831,
+  "operators": 12
+ },
+ {
   "date": "2026-08-31",
   "list": "non-scheduled",
   "source": "dgca",

@@ -1,0 +1,356 @@
+{
+ "from": "2026-08-31",
+ "to": "2026-10-31",
+ "scope": [
+  "non-scheduled",
+  "scheduled"
+ ],
+ "added": [
+  {
+   "reg": "VT-AWD",
+   "operator": "Air India",
+   "operatorId": "air-india",
+   "model": "B787-9",
+   "type": "Boeing 787-9"
+  },
+  {
+   "reg": "VT-CSA",
+   "operator": "Miraj Aviation",
+   "operatorId": "miraj-aviation",
+   "model": "A109S",
+   "type": "Leonardo AW109"
+  },
+  {
+   "reg": "VT-HCX",
+   "operator": "Trans Bharat Aviation",
+   "operatorId": "trans-bharat-aviation",
+   "model": "AS350B3",
+   "type": "Airbus H125 (AS350)"
+  },
+  {
+   "reg": "VT-IOV",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A320-251N",
+   "type": "Airbus A320neo"
+  },
+  {
+   "reg": "VT-IOW",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A320-251N",
+   "type": "Airbus A320neo"
+  },
+  {
+   "reg": "VT-IOX",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A320-251N",
+   "type": "Airbus A320neo"
+  },
+  {
+   "reg": "VT-IOY",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A320-251N",
+   "type": "Airbus A320neo"
+  },
+  {
+   "reg": "VT-JMV",
+   "operator": "Kestrel Aviation",
+   "operatorId": "kestrel-aviation",
+   "model": "AS350B3E",
+   "type": "Airbus H125 (AS350)"
+  },
+  {
+   "reg": "VT-JMW",
+   "operator": "Kestrel Aviation",
+   "operatorId": "kestrel-aviation",
+   "model": "AS350B3E",
+   "type": "Airbus H125 (AS350)"
+  },
+  {
+   "reg": "VT-NIS",
+   "operator": "Sparzana Aviation",
+   "operatorId": "sparzana-aviation",
+   "model": "Hawker 800XP",
+   "type": "Hawker 800/850/900"
+  },
+  {
+   "reg": "VT-NLD",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A321-253NY",
+   "type": "Airbus A321neo"
+  },
+  {
+   "reg": "VT-NOK",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A321-251NX",
+   "type": "Airbus A321neo"
+  },
+  {
+   "reg": "VT-NOM",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A321-251NX",
+   "type": "Airbus A321neo"
+  },
+  {
+   "reg": "VT-NON",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A321-251NX",
+   "type": "Airbus A321neo"
+  },
+  {
+   "reg": "VT-NOV",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A321-251NX",
+   "type": "Airbus A321neo"
+  },
+  {
+   "reg": "VT-NPL",
+   "operator": "Krystal Aviation Services",
+   "operatorId": "krystal-aviation-services",
+   "model": "BEECHCRAFT PREMIER 1A-390",
+   "type": "Beechcraft Premier I"
+  },
+  {
+   "reg": "VT-RSR",
+   "operator": "Jetlinr Airways",
+   "operatorId": "jetlinr-airways",
+   "model": "Hawker 750",
+   "type": "Hawker 800/850/900"
+  },
+  {
+   "reg": "VT-YBS",
+   "operator": "Akasa Air",
+   "operatorId": "akasa-air",
+   "model": "B737-8200",
+   "type": "Boeing 737-8-200"
+  },
+  {
+   "reg": "VT-YBT",
+   "operator": "Akasa Air",
+   "operatorId": "akasa-air",
+   "model": "B737-8200",
+   "type": "Boeing 737-8-200"
+  }
+ ],
+ "removed": [
+  {
+   "reg": "VT-BAS",
+   "operator": "VSR Ventures",
+   "operatorId": "vsr-ventures",
+   "model": "SKA B200",
+   "type": "Beechcraft King Air 200"
+  },
+  {
+   "reg": "VT-DBL",
+   "operator": "VSR Ventures",
+   "operatorId": "vsr-ventures",
+   "model": "LEARJET-45 XR",
+   "type": "Learjet 40/45"
+  },
+  {
+   "reg": "VT-GVL",
+   "operator": "Global Vectra Helicorp",
+   "operatorId": "global-vectra-helicorp",
+   "model": "BELL 412 EP",
+   "type": "Bell 412"
+  },
+  {
+   "reg": "VT-HFX",
+   "operator": "Syandan Aviation",
+   "operatorId": "syandan-aviation",
+   "model": "EC-130T2",
+   "type": "Airbus H130"
+  },
+  {
+   "reg": "VT-IJI",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A320-271N",
+   "type": "Airbus A320neo"
+  },
+  {
+   "reg": "VT-IJY",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A320-271N",
+   "type": "Airbus A320neo"
+  },
+  {
+   "reg": "VT-IUO",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A321-271NX",
+   "type": "Airbus A321neo"
+  },
+  {
+   "reg": "VT-IUP",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A321-271NX",
+   "type": "Airbus A321neo"
+  },
+  {
+   "reg": "VT-IVP",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A320-271N",
+   "type": "Airbus A320neo"
+  },
+  {
+   "reg": "VT-IVZ",
+   "operator": "IndiGo",
+   "operatorId": "indigo",
+   "model": "A320-271N",
+   "type": "Airbus A320neo"
+  },
+  {
+   "reg": "VT-KNB",
+   "operator": "Forum I Aviation",
+   "operatorId": "forum-i-aviation",
+   "model": "HAWKER 850XP",
+   "type": "Hawker 800/850/900"
+  },
+  {
+   "reg": "VT-MPG",
+   "operator": "Saarthi Airways",
+   "operatorId": "saarthi-airways",
+   "model": "SUPER KING AIR B200",
+   "type": "Beechcraft King Air 200"
+  },
+  {
+   "reg": "VT-MXD",
+   "operator": "SpiceJet",
+   "operatorId": "spicejet",
+   "model": "B737-8",
+   "type": "Boeing 737-8"
+  },
+  {
+   "reg": "VT-MXE",
+   "operator": "SpiceJet",
+   "operatorId": "spicejet",
+   "model": "B737-8",
+   "type": "Boeing 737-8"
+  },
+  {
+   "reg": "VT-MXI",
+   "operator": "SpiceJet",
+   "operatorId": "spicejet",
+   "model": "B737-8",
+   "type": "Boeing 737-8"
+  },
+  {
+   "reg": "VT-SLC",
+   "operator": "SpiceJet",
+   "operatorId": "spicejet",
+   "model": "B737-900",
+   "type": "Boeing 737"
+  },
+  {
+   "reg": "VT-SLF",
+   "operator": "SpiceJet",
+   "operatorId": "spicejet",
+   "model": "B737-800",
+   "type": "Boeing 737-800"
+  },
+  {
+   "reg": "VT-SLG",
+   "operator": "SpiceJet",
+   "operatorId": "spicejet",
+   "model": "B737-800",
+   "type": "Boeing 737-800"
+  },
+  {
+   "reg": "VT-SRC",
+   "operator": "VSR Ventures",
+   "operatorId": "vsr-ventures",
+   "model": "BEECHCRAFT KING AIR B200",
+   "type": "Beechcraft King Air 200"
+  },
+  {
+   "reg": "VT-SZL",
+   "operator": "SpiceJet",
+   "operatorId": "spicejet",
+   "model": "B737-900",
+   "type": "Boeing 737"
+  },
+  {
+   "reg": "VT-TGG",
+   "operator": "Air India Express",
+   "operatorId": "air-india-express",
+   "model": "B737-800",
+   "type": "Boeing 737-800"
+  },
+  {
+   "reg": "VT-TGH",
+   "operator": "Air India Express",
+   "operatorId": "air-india-express",
+   "model": "B737-800",
+   "type": "Boeing 737-800"
+  },
+  {
+   "reg": "VT-VNS",
+   "operator": "Air India Express",
+   "operatorId": "air-india-express",
+   "model": "A320-216",
+   "type": "Airbus A320"
+  }
+ ],
+ "moved": [
+  {
+   "reg": "VT-TNL",
+   "from": "Air India",
+   "fromId": "air-india",
+   "to": "Air India Express",
+   "toId": "air-india-express",
+   "model": "A320-251N"
+  },
+  {
+   "reg": "VT-TNM",
+   "from": "Air India",
+   "fromId": "air-india",
+   "to": "Air India Express",
+   "toId": "air-india-express",
+   "model": "A320-251N"
+  },
+  {
+   "reg": "VT-TYC",
+   "from": "Air India",
+   "fromId": "air-india",
+   "to": "Air India Express",
+   "toId": "air-india-express",
+   "model": "A320-251N"
+  },
+  {
+   "reg": "VT-TYD",
+   "from": "Air India",
+   "fromId": "air-india",
+   "to": "Air India Express",
+   "toId": "air-india-express",
+   "model": "A320-251N"
+  },
+  {
+   "reg": "VT-TYE",
+   "from": "Air India",
+   "fromId": "air-india",
+   "to": "Air India Express",
+   "toId": "air-india-express",
+   "model": "A320-251N"
+  },
+  {
+   "reg": "VT-TYG",
+   "from": "Air India",
+   "fromId": "air-india",
+   "to": "Air India Express",
+   "toId": "air-india-express",
+   "model": "A320-251N"
+  }
+ ]
+}

@@ -30,12 +30,6 @@
   "wake": "H"
  },
  {
-  "icao": "B772",
-  "engines": 2,
-  "engineKind": "jet",
-  "wake": "H"
- },
- {
   "icao": "PC24",
   "engines": 2,
   "engineKind": "jet",
@@ -502,6 +496,12 @@
   "engines": 2,
   "engineKind": "piston",
   "wake": "L"
+ },
+ {
+  "icao": "B772",
+  "engines": 2,
+  "engineKind": "jet",
+  "wake": "H"
  },
  {
   "icao": "PA34",

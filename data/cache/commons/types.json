@@ -7869,5 +7869,95 @@
     ]
    }
   ]
+ },
+ "Hawker 750": {
+  "checkedAt": "2026-12-04T04:38:10.702Z",
+  "category": "Category:Hawker 750",
+  "candidates": [
+   {
+    "file": "File:ES-PHR (12241022114).jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ES-PHR_%2812241022114%29.jpg/1280px-ES-PHR_%2812241022114%29.jpg",
+    "width": 2304,
+    "height": 1536,
+    "author": "Alec Wilson from Hampton-in-Arden, UK",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:ES-PHR_(12241022114).jpg",
+    "date": "2014-01-24 12:14",
+    "score": 70,
+    "flags": [
+     "view",
+     "big"
+    ]
+   },
+   {
+    "file": "File:Hawker Beechcraft 750 AN1544994.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Hawker_Beechcraft_750_AN1544994.jpg",
+    "width": 1200,
+    "height": 800,
+    "author": "Igor Dvurekov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hawker_Beechcraft_750_AN1544994.jpg",
+    "date": "18 June 2009",
+    "score": 50,
+    "flags": [
+     "view",
+     "medium",
+     "old(2009)"
+    ]
+   },
+   {
+    "file": "File:Hawker Beechcraft 750, NetJets Europe JP7664611.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Hawker_Beechcraft_750%2C_NetJets_Europe_JP7664611.jpg",
+    "width": 1200,
+    "height": 800,
+    "author": "Aktug Ates",
+    "license": "GFDL 1.2",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hawker_Beechcraft_750,_NetJets_Europe_JP7664611.jpg",
+    "date": "15 August 2013",
+    "score": 50,
+    "flags": [
+     "view",
+     "medium",
+     "old(2013)"
+    ]
+   },
+   {
+    "file": "File:Hawker Beechcraft 750, NetJets Europe JP6376070.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Hawker_Beechcraft_750%2C_NetJets_Europe_JP6376070.jpg",
+    "width": 1200,
+    "height": 800,
+    "author": "Peter Bakema",
+    "license": "GFDL 1.2",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hawker_Beechcraft_750,_NetJets_Europe_JP6376070.jpg",
+    "date": "2 October 2008",
+    "score": 50,
+    "flags": [
+     "view",
+     "medium",
+     "old(2008)"
+    ]
+   },
+   {
+    "file": "File:Hawker 750 NetJets Europe, LUX Luxembourg (Findel), Luxembourg PP1222982486.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Hawker_750_NetJets_Europe%2C_LUX_Luxembourg_%28Findel%29%2C_Luxembourg_PP1222982486.jpg",
+    "width": 1200,
+    "height": 800,
+    "author": "Peter Bakema",
+    "license": "GFDL 1.2",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hawker_750_NetJets_Europe,_LUX_Luxembourg_(Findel),_Luxembourg_PP1222982486.jpg",
+    "date": "2 October 2008",
+    "score": 50,
+    "flags": [
+     "view",
+     "medium",
+     "old(2008)"
+    ]
+   }
+  ]
  }
 }

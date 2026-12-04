@@ -1,0 +1,49 @@
+{
+ "generatedAt": "2026-12-04T04:40:22.991Z",
+ "snapshot": "2026-10-31",
+ "previous": "2026-08-31",
+ "sources": [
+  {
+   "category": "non-scheduled",
+   "file": "ns-oper.pdf",
+   "asOn": "2026-10-31",
+   "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/airOperation/certification/nonscheduled/ns-oper.pdf",
+   "sha256": "183d308c814707b35649afd1c7aba36eb5fc0e5c85cff27071b28e38fe05e783",
+   "bytes": 655199,
+   "operators": 142,
+   "aircraft": 471
+  },
+  {
+   "category": "scheduled",
+   "file": "sch-oper.pdf",
+   "asOn": "2026-10-31",
+   "url": "https://public-prd-dgca.s3.ap-south-1.amazonaws.com/InventoryList/airOperation/certification/scheduled/sch-oper.pdf",
+   "sha256": "5cb51b6926287f8bd708beb864fd8006185cac8df63047f9a3d5578221090701",
+   "bytes": 495789,
+   "operators": 12,
+   "aircraft": 831
+  }
+ ],
+ "counts": {
+  "aircraft": 1302,
+  "operators": 153,
+  "scheduled": 831,
+  "nonScheduled": 471,
+  "fixedWing": 1064,
+  "rotary": 227,
+  "balloons": 11,
+  "withHex": 1089
+ },
+ "issues": [
+  {
+   "level": "warn",
+   "message": "Count mismatch for Interglobe Aviation Ltd. / A320-251N: stated 116, parsed 114 (pages 5)",
+   "category": "scheduled"
+  },
+  {
+   "level": "warn",
+   "message": "Count mismatch for Interglobe Aviation Ltd. / A321-252NX: stated 168, parsed 140 (pages 6)",
+   "category": "scheduled"
+  }
+ ]
+}
