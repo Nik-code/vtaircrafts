@@ -552,12 +552,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-02-27",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "33003",
+   "yearOfManufacture": 2002,
+   "owner": "NAURU 33003 LEASING CORPORATION",
+   "lessor": "VMAN AVIATION SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -4326,12 +4326,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-03-18",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "760616",
+   "yearOfManufacture": 2006,
+   "owner": "EAGLE COPTERS LTD",
+   "lessor": "EAGLE COPTERS LTD"
   }
  },
  {
@@ -5091,12 +5091,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-01-13",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "69263",
+   "yearOfManufacture": 2026,
+   "owner": "BRAHMAPUTRA EKAM AVIATION LIMITED",
+   "lessor": "AI FLEET SERVICES IFSC LIMITED"
   }
  },
  {
@@ -5142,12 +5142,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-05-18",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "69264",
+   "yearOfManufacture": 2026,
+   "owner": "BRAHMAPUTRA DVE AVIATION LIMITED",
+   "lessor": "AI FLEET SERVICES IFSC LIMITED"
   }
  },
  {
@@ -5193,12 +5193,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-07-07",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "69265",
+   "yearOfManufacture": 2026,
+   "owner": "BRAHMAPUTRA CHATWARI AVIATION LIMITED",
+   "lessor": "AI FLEET SERVICES IFSC LIMITED"
   }
  },
  {
@@ -5244,12 +5244,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-09-01",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "69266",
+   "yearOfManufacture": 2026,
+   "owner": "BRAHMAPUTRA TRINI AVIATION LIMITED",
+   "lessor": "AI FLEET SERVICES IFSC LIMITED"
   }
  },
  {
@@ -6315,12 +6315,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-09",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "6134",
+   "yearOfManufacture": 2019,
+   "owner": "FORUM I AVIATION PVT LTD",
+   "lessor": "-"
   }
  },
  {
@@ -7135,8 +7135,8 @@
    "deregisteredOn": "2026-10-30",
    "msn": "4314",
    "yearOfManufacture": 2010,
-   "owner": "CELESTIAL AVIATION",
-   "lessor": "CELESTIAL AVIATION"
+   "owner": "CELESTIAL AVIATION TRADING 8 LIMITED",
+   "lessor": "CELESTIAL AVIATION TRADING 8 LIMITED"
   }
  },
  {
@@ -7284,12 +7284,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-02-02",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "1052",
+   "yearOfManufacture": 2024,
+   "owner": "SHIVAN AADITHYA AIR SERVICES PVT LTD",
+   "lessor": "-"
   }
  },
  {
@@ -10242,12 +10242,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-08",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "60195",
+   "yearOfManufacture": 2026,
+   "owner": "POONAWALLA AVIATION PVT. LTD.",
+   "lessor": "-"
   }
  },
  {
@@ -11670,12 +11670,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-06-12",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "5845",
+   "yearOfManufacture": 2010,
+   "owner": "VISTAJET MALTA AIRCRAFT ONE MAPCC LIMITED",
+   "lessor": "VISTAJET LEASING IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -11721,12 +11721,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-08-14",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "5870",
+   "yearOfManufacture": 2011,
+   "owner": "AYS AVIATION LLC",
+   "lessor": "AYS AVIATION LLC"
   }
  },
  {
@@ -15036,12 +15036,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-01-27",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "1236",
+   "yearOfManufacture": 2015,
+   "owner": "TRUENOORD GHAGHRA LIMITED",
+   "lessor": "TRUENOORD GHAGHRA LIMITED"
   }
  },
  {
@@ -15087,12 +15087,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-03-11",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "1729",
+   "yearOfManufacture": 2026,
+   "owner": "AWAS AVIATION TRADING DAC",
+   "lessor": "VMAN AVIATION SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -15138,12 +15138,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-03-27",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "1737",
+   "yearOfManufacture": 2026,
+   "owner": "AWAS AVIATION TRADING DAC",
+   "lessor": "VMAN AVIATION SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -16311,12 +16311,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-03-13",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "14501121",
+   "yearOfManufacture": 2010,
+   "owner": "MRG AVIATION IFSC PRIVATE LIMITED",
+   "lessor": "MRG AVIATION IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -18198,12 +18198,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-03-27",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "9792",
+   "yearOfManufacture": 2026,
+   "owner": "HIMALAYAN HELI SERVICES LIMITED",
+   "lessor": "-"
   }
  },
  {
@@ -19524,12 +19524,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-02",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "9849",
+   "yearOfManufacture": 2025,
+   "owner": "GD HELICOPTER FINANCE LIMITED",
+   "lessor": "GD HELICOPTER FINANCE LIMITED"
   }
  },
  {
@@ -19626,12 +19626,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-03-25",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "9583",
+   "yearOfManufacture": 2013,
+   "owner": "INDO PACIFIC AVIATION PVT. LTD",
+   "lessor": "-"
   }
  },
  {
@@ -19681,8 +19681,8 @@
    "deregisteredOn": "2026-04-21",
    "msn": "432",
    "yearOfManufacture": 2017,
-   "owner": "(IRELAND) LIMITED MERRITT AVIATIONS LIMITED",
-   "lessor": "(IRELAND) LIMITED MERRITT AVIATIONS LIMITED"
+   "owner": "MERRITT AVIATIONS LIMITED",
+   "lessor": "MERRITT AVIATIONS LIMITED"
   }
  },
  {
@@ -27378,12 +27378,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-02-03",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "12833",
+   "yearOfManufacture": 2026,
+   "owner": "NANABOSHI LEASING CO., LTD.",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -27633,12 +27633,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-01-07",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13100",
+   "yearOfManufacture": 2025,
+   "owner": "INDICAN LEASING 4 DESIGNATED ACTIVITY COMPANY",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -27684,12 +27684,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-03-18",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13092",
+   "yearOfManufacture": 2026,
+   "owner": "JACKSON SQUARE AVIATION IRELAND LIMITED",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -27735,12 +27735,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-09",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13125",
+   "yearOfManufacture": 2026,
+   "owner": "JACKSON SQUARE AVIATION IRELAND LIMITED",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -27837,12 +27837,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-07-20",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13322",
+   "yearOfManufacture": 2026,
+   "owner": "JACKSON SQUARE AVIATION IRELAND LIMITED",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -27888,12 +27888,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-07-14",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13284",
+   "yearOfManufacture": 2026,
+   "owner": "JACKSON SQUARE AVIATION IRELAND LIMITED",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -27939,12 +27939,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-07-16",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13321",
+   "yearOfManufacture": 2026,
+   "owner": "JACKSON SQUARE AVIATION IRELAND LIMITED",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -27990,12 +27990,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-08-07",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13406",
+   "yearOfManufacture": 2026,
+   "owner": "INDICAN LEASING 17 DESIGNATED ACTIVITY COMPANY",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -28041,12 +28041,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-09-07",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13455",
+   "yearOfManufacture": 2026,
+   "owner": "INDICAN LEASING 13 DESIGNATED ACTIVITY COMPANY",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -28092,12 +28092,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-09-23",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13461",
+   "yearOfManufacture": 2026,
+   "owner": "JACKSON SQUARE AVIATION IRELAND LIMITED",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -28143,12 +28143,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-09-28",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13453",
+   "yearOfManufacture": 2026,
+   "owner": "JACKSON SQUARE AVIATION IRELAND LIMITED",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -28194,12 +28194,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-10-26",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13554",
+   "yearOfManufacture": 2026,
+   "owner": "JACKSON SQUARE AVIATION IRELAND LIMITED",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -38955,12 +38955,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-02-16",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "9861",
+   "yearOfManufacture": 2025,
+   "owner": "KESTREL AVIATION PVT.LTD.",
+   "lessor": "-"
   }
  },
  {
@@ -39006,12 +39006,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-20",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "9863",
+   "yearOfManufacture": 2025,
+   "owner": "KESTREL AVIATION PVT. LTD.",
+   "lessor": "-"
   }
  },
  {
@@ -44463,7 +44463,7 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": "2025-12-30",
+   "registeredOn": "2026-01-05",
    "deregisteredOn": null,
    "msn": "12890",
    "yearOfManufacture": 2025,
@@ -44565,7 +44565,7 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": "2025-12-29",
+   "registeredOn": "2026-01-05",
    "deregisteredOn": null,
    "msn": "12959",
    "yearOfManufacture": 2025,
@@ -44616,12 +44616,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-02-27",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13053",
+   "yearOfManufacture": 2026,
+   "owner": "EXPLORER LEASING CO., LTD.",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -44667,12 +44667,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-01-12",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "258840",
+   "yearOfManufacture": 2007,
+   "owner": "NUTANA AVIATION CAPITAL IFSC PRIVATE LIMITED",
+   "lessor": "NUTANA AVIATION CAPITAL IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -44922,12 +44922,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-01-08",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "12622",
+   "yearOfManufacture": 2025,
+   "owner": "INDIJET LEASING 2 DESIGNATED ACTIVITY COMPANY",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -44973,12 +44973,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-10",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "12926",
+   "yearOfManufacture": 2026,
+   "owner": "INDICAN LEASING 8 DESIGNATED ACTIVITY COMPANY",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45024,12 +45024,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-06-10",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13018",
+   "yearOfManufacture": 2026,
+   "owner": "INDICAN LEASING 8 DESIGNATED ACTIVITY COMPANY",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45075,12 +45075,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-09-15",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13173",
+   "yearOfManufacture": 2026,
+   "owner": "INDICAN LEASING 18 DESIGNATED ACTIVITY COMPANY",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45177,12 +45177,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-05-12",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13214",
+   "yearOfManufacture": 2026,
+   "owner": "MASL IRELAND (22) LIMITED",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45228,12 +45228,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-06-17",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13260",
+   "yearOfManufacture": 2026,
+   "owner": "MASL IRELAND (22) LIMITED",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45279,12 +45279,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-06-09",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13290",
+   "yearOfManufacture": 2026,
+   "owner": "MASL IRELAND (22) LIMITED",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45330,12 +45330,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-07-23",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13350",
+   "yearOfManufacture": 2026,
+   "owner": "AIRCASTLE (IRELAND) DAC",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45381,12 +45381,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-10-21",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13368",
+   "yearOfManufacture": 2026,
+   "owner": "AIRCASTLE (IRELAND) DAC",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45432,12 +45432,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-07-24",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13398",
+   "yearOfManufacture": 2026,
+   "owner": "AIRCASTLE (IRELAND) DAC",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45483,12 +45483,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-09-01",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13377",
+   "yearOfManufacture": 2026,
+   "owner": "AIRCASTLE (IRELAND) DAC",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45534,12 +45534,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-10-07",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13283",
+   "yearOfManufacture": 2026,
+   "owner": "AIRCASTLE (IRELAND) DAC",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45585,12 +45585,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-10-07",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "13441",
+   "yearOfManufacture": 2026,
+   "owner": "AIRCASTLE (IRELAND) DAC",
+   "lessor": "INTERGLOBE AVIATION FINANCIAL SERVICES IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -45636,12 +45636,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-23",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "RB293",
+   "yearOfManufacture": 2012,
+   "owner": "KRYSTAL AVIATION SERVICES PVT. LTD.",
+   "lessor": "-"
   }
  },
  {
@@ -45687,12 +45687,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-02-03",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "6868",
+   "yearOfManufacture": 2009,
+   "owner": "M/S. AMAN AVIATION AND AEROSPACE SOLUTIONS PVT LTD",
+   "lessor": "-"
   }
  },
  {
@@ -45840,12 +45840,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-01",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "69285",
+   "yearOfManufacture": 2026,
+   "owner": "AS AIR LEASE 217 (IRELAND) LIMITED",
+   "lessor": "AS AIR LEASE 217 (IRELAND) LIMITED"
   }
  },
  {
@@ -45891,12 +45891,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-24",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "69284",
+   "yearOfManufacture": 2026,
+   "owner": "AS AIR LEASE 218 (IRELAND) LIMITED",
+   "lessor": "AS AIR LEASE 218 (IRELAND) LIMITED"
   }
  },
  {
@@ -47523,12 +47523,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-10",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "325",
+   "yearOfManufacture": 2016,
+   "owner": "VIJAYANAND TRAVELS PRIVATE LIMITED",
+   "lessor": "-"
   }
  },
  {
@@ -50226,12 +50226,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-02-17",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "1084",
+   "yearOfManufacture": 2025,
+   "owner": "GD HELICOPTER FINANCE I LIMITED",
+   "lessor": "GD HELICOPTER FINANCE I LIMITED"
   }
  },
  {
@@ -54867,12 +54867,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-02-13",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "-",
+   "yearOfManufacture": 2020,
+   "owner": "AER LLC",
+   "lessor": "AER LLC"
   }
  },
  {
@@ -55734,12 +55734,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-01-27",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "57552",
+   "yearOfManufacture": 2025,
+   "owner": "SPAN AIR PVT. LTD",
+   "lessor": "-"
   }
  },
  {
@@ -61752,12 +61752,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-03-20",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "604",
+   "yearOfManufacture": 2008,
+   "owner": "PASSERINE INVESTMENTS LTD",
+   "lessor": "OEL AVIATION IFSC PRIVATE LIMITED"
   }
  },
  {
@@ -65424,12 +65424,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-01",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67868",
+   "yearOfManufacture": 2026,
+   "owner": "JINGWEI AVIATION CAPITAL LIMITED",
+   "lessor": "JINGWEI AVIATION CAPITAL LIMITED"
   }
  },
  {
@@ -65475,12 +65475,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-03-30",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67869",
+   "yearOfManufacture": 2026,
+   "owner": "JINGWEI AVIATION CAPITAL LIMITED",
+   "lessor": "JINGWEI AVIATION CAPITAL LIMITED"
   }
  },
  {
@@ -65526,12 +65526,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-04-24",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67870",
+   "yearOfManufacture": 2026,
+   "owner": "BOC AVIATION (IRELAND) LIMITED",
+   "lessor": "BOC AVIATION (IRELAND) LIMITED"
   }
  },
  {
@@ -65577,12 +65577,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-02-16",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67871",
+   "yearOfManufacture": 2026,
+   "owner": "KS I AIRCRAFT AOE TWO DAC",
+   "lessor": "KS I AIRCRAFT AOE TWO DAC"
   }
  },
  {
@@ -65628,12 +65628,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-02-04",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67872",
+   "yearOfManufacture": 2026,
+   "owner": "ALTITUDE II AIRCRAFT SIXTEEN DAC",
+   "lessor": "ALTITUDE II AIRCRAFT SIXTEEN DAC"
   }
  },
  {
@@ -65679,12 +65679,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-01-29",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67873",
+   "yearOfManufacture": 2026,
+   "owner": "KS I AIRCRAFT AOE TWO DAC",
+   "lessor": "KS I AIRCRAFT AOE TWO DAC"
   }
  },
  {
@@ -65730,12 +65730,12 @@
   "firstSeen": "2026-05-31",
   "history": {
    "firstSnapshot": "2026-05-31",
-   "registeredOn": null,
+   "registeredOn": "2026-03-03",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67874",
+   "yearOfManufacture": 2026,
+   "owner": "JINGWEI AVIATION CAPITAL LIMITED",
+   "lessor": "JINGWEI AVIATION CAPITAL LIMITED"
   }
  },
  {
@@ -65781,12 +65781,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-06-22",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67875",
+   "yearOfManufacture": 2026,
+   "owner": "BOC AVIATION (IRELAND) LIMITED",
+   "lessor": "BOC AVIATION (IRELAND) LIMITED"
   }
  },
  {
@@ -65832,12 +65832,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-07-07",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67876",
+   "yearOfManufacture": 2026,
+   "owner": "BOC AVIATION (IRELAND) LIMITED",
+   "lessor": "BOC AVIATION (IRELAND) LIMITED"
   }
  },
  {
@@ -65883,12 +65883,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-08-21",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67877",
+   "yearOfManufacture": 2026,
+   "owner": "AVOLON LEASING IRELAND 3 LIMITED",
+   "lessor": "AVOLON LEASING IRELAND 3 LIMITED"
   }
  },
  {
@@ -65934,12 +65934,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-09-03",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67878",
+   "yearOfManufacture": 2026,
+   "owner": "AVOLON LEASING IRELAND 3 LIMITED",
+   "lessor": "AVOLON LEASING IRELAND 3 LIMITED"
   }
  },
  {
@@ -65985,12 +65985,12 @@
   "firstSeen": "2026-10-31",
   "history": {
    "firstSnapshot": "2026-10-31",
-   "registeredOn": null,
+   "registeredOn": "2026-09-03",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "67879",
+   "yearOfManufacture": 2026,
+   "owner": "AVOLON LEASING IRELAND 3 LIMITED",
+   "lessor": "AVOLON LEASING IRELAND 3 LIMITED"
   }
  },
  {
@@ -66087,12 +66087,12 @@
   "firstSeen": "2026-08-31",
   "history": {
    "firstSnapshot": "2026-08-31",
-   "registeredOn": null,
+   "registeredOn": "2026-06-10",
    "deregisteredOn": null,
-   "msn": null,
-   "yearOfManufacture": null,
-   "owner": null,
-   "lessor": null
+   "msn": "033",
+   "yearOfManufacture": 2026,
+   "owner": "MERRITT AVIATIONS LIMITED",
+   "lessor": "MERRITT AVIATIONS LIMITED"
   }
  },
  {

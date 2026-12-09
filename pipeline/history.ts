@@ -57,6 +57,10 @@ function checkReports(reports: ReportResult[]) {
   const bad = reports.flatMap((r) => r.rows.filter((x) => !/^VT-[A-Z]{3}$/.test(x.reg)));
   console.log(`   ${rows} row(s) across ${reports.length} report(s), ${dropped} dropped, ${bad.length} invalid registration(s)`);
   if (bad.length) throw new Error(`invalid registrations: ${bad.map((b) => b.reg).join(", ")}`);
+  // A layout change shows up as a report losing most of its rows; fail loudly rather than
+  // publish a snapshot without them.
+  const broken = reports.filter((r) => r.dropped.length > r.rows.length);
+  if (broken.length) throw new Error(`mostly dropped: ${broken.map((r) => `${r.file} (${r.rows.length} rows, ${r.dropped.length} dropped)`).join("; ")}`);
 }
 
 main().catch((e) => {

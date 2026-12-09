@@ -528,6 +528,12 @@
   "wake": "M"
  },
  {
+  "icao": "DA42",
+  "engines": 2,
+  "engineKind": "piston",
+  "wake": "L"
+ },
+ {
   "icao": "DA40",
   "engines": 1,
   "engineKind": "piston",
@@ -549,12 +555,6 @@
   "icao": "R66",
   "engines": 1,
   "engineKind": "turboprop",
-  "wake": "L"
- },
- {
-  "icao": "DA42",
-  "engines": 2,
-  "engineKind": "piston",
   "wake": "L"
  },
  {

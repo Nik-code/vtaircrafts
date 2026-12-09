@@ -330,7 +330,10 @@ function detectAlignment(pages: Array<{ layout: Layout; anchors: Word[]; bands: 
   for (const p of pages) {
     const body = p.words.filter((w) => PARTY.has(colOf(p.layout, w) ?? "") && !p.bands.some((b) => w.cy >= b.top && w.cy <= b.bottom));
     const headerBottom = Math.max(0, ...p.bands.filter((b) => b.bottom < p.anchors[0].cy).map((b) => b.bottom));
-    if (body.some((w) => w.cy > headerBottom && w.cy < p.anchors[0].cy - 4)) pagesWithLead += 1;
+    // An eGCA page with no header of its own opens with the tail of the previous page's
+    // last record, which says nothing about alignment.
+    const continued = p.layout.wraps && !p.bands.length;
+    if (!continued && body.some((w) => w.cy > headerBottom && w.cy < p.anchors[0].cy - 4)) pagesWithLead += 1;
     const below = groupRows(body.filter((w) => w.cy > p.anchors[p.anchors.length - 1].cy + 4), 4);
     if (below.some((row) => !PAGE_FOOTER.test(joinText(row)))) pagesWithTrail += 1;
     p.anchors.forEach((a, i) => {
