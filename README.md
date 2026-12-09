@@ -74,7 +74,7 @@ DGCA PDFs ──▶ pdftotext -bbox-layout ──▶ positional parsers ──�
    year and serial from VRS standing-data, CC0).
 7. The Next.js app is a static export that reads `data/latest/` at build time.
 
-A GitHub Actions workflow runs fetch → parse → images → build on the 3rd of every month
+A GitHub Actions workflow runs fetch → parse → images → build every Monday
 and commits the new snapshot; the new snapshot simply extends the chain, so the event log
 grows without re-reading the archive. Deploys happen from `main`.
 
