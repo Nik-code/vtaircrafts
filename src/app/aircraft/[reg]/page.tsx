@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getAircraft, getAircraftByReg, getArchive, getArchivedByReg, getEventsFor, getMeta, getOperator } from "@/lib/data";
 import { ageOf } from "@/lib/registry";
-import { answersFor, archivedAnswersFor, isThinArchive } from "@/lib/answers";
+import { answersFor, archivedAnswersFor, isUnindexedArchive } from "@/lib/answers";
 import { Container } from "@/components/ui/Container";
 import { Photo, PhotoCredit } from "@/components/ui/Photo";
 import { Placard } from "@/components/aircraft/Placard";
@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: PageProps<"/aircraft/[reg]">)
     description: ans.description,
     alternates: { canonical },
     openGraph: { title: ans.title, description: ans.description },
-    ...(isThinArchive(h) ? { robots: { index: false, follow: true } } : {}),
+    ...(isUnindexedArchive(h) ? { robots: { index: false, follow: true } } : {}),
   };
 }
 

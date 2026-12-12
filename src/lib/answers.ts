@@ -174,3 +174,13 @@ export function archivedAnswersFor(h: ArchivedAircraft, summary: { sentence: str
 export function isThinArchive(h: ArchivedAircraft): boolean {
   return !h.training && h.stints.length === 0 && !ownerName(h.owner)?.name;
 }
+
+/**
+ * Archived pages kept out of the index and the sitemap (they stay reachable and linked): thin ones, and
+ * every deregistered aircraft. Deregistered tails are history, 1,237 of the 2,319 archive pages, and the
+ * site has been held back in Google search since the archive went live on 25 Oct 2026. Aircraft still on
+ * the Indian register (private, flying-school and off-permit) stay indexed: they carry most search demand.
+ */
+export function isUnindexedArchive(h: ArchivedAircraft): boolean {
+  return h.status === "deregistered" || isThinArchive(h);
+}
